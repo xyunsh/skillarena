@@ -195,8 +195,9 @@
   homepage: https://github.com/bencium/bencium-marketplace/tree/main/bencium-innovative-ux-designer/skills/bencium-innovative-ux-designer
   installName: bencium-innovative-ux-designer
   # Pointed out by the author (2026-11-12): a staged process, not a one-shot page generator.
-  workflow: Ten typography-led HTML design directions (A–J) for a person to judge by eye, an explicit choice to
-    lock one, then production work built from the locked direction.
+  workflow: Ten typography-led HTML design directions (A–J) for a person to judge
+    by eye, an explicit choice to lock one, then production work built from the
+    locked direction.
   # Install methods from the author's README (they install the latest version, not the pinned commit).
   install:
     - label: skills.sh CLI
@@ -1745,3 +1746,92 @@
     - label: skills.sh CLI
       commands: npx skills add MengTo/Skills --skill webgl-landing-steering
   commit: 5ea1661a0e05d82b054553daaa6baf6d0233c33c
+- id: emil-gestures
+  name: "Gestures"
+  author: emilkowalski
+  repo: https://github.com/emilkowalski/skills
+  path: skills/gestures
+  license: MIT
+  homepage: https://github.com/emilkowalski/skills/tree/main/skills/gestures
+  installName: gestures
+  # From ui-skills.com (installs the latest version, not the pinned commit).
+  install:
+    - label: skills.sh CLI
+      commands: npx skills add emilkowalski/skills --skill gestures
+  commit: cdc447ac47ade70daa931b5134a56f9ba0b26e95
+- id: responsive-design
+  name: "Responsive Design"
+  author: wshobson
+  repo: https://github.com/wshobson/agents
+  path: plugins/ui-design/skills/responsive-design
+  license: MIT
+  homepage: https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/responsive-design
+  installName: responsive-design
+  # Install methods from the author's README (they install the latest version, not the pinned commit).
+  install:
+    - label: skills.sh CLI
+      commands: npx skills add wshobson/agents --skill responsive-design
+    - label: Claude Code plugin marketplace
+      commands: |-
+        /plugin marketplace add wshobson/agents
+        /plugin install ui-design@claude-code-workflows
+      note: Installs the ui-design plugin, which includes responsive-design. Run these
+        inside Claude Code.
+  commit: c96b5f6552dba32e4492307493ee613581430715
+- id: web-component-design
+  name: "Web Component Design"
+  author: wshobson
+  repo: https://github.com/wshobson/agents
+  path: plugins/ui-design/skills/web-component-design
+  license: MIT
+  homepage: https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/web-component-design
+  installName: web-component-design
+  # Install methods from the author's README (they install the latest version, not the pinned commit).
+  install:
+    - label: skills.sh CLI
+      commands: npx skills add wshobson/agents --skill web-component-design
+    - label: Claude Code plugin marketplace
+      commands: |-
+        /plugin marketplace add wshobson/agents
+        /plugin install ui-design@claude-code-workflows
+      note: Installs the ui-design plugin, which includes web-component-design. Run
+        these inside Claude Code.
+  commit: c96b5f6552dba32e4492307493ee613581430715
+- id: mobile-android-design
+  name: "Mobile Android Design"
+  author: wshobson
+  repo: https://github.com/wshobson/agents
+  path: plugins/ui-design/skills/mobile-android-design
+  license: MIT
+  homepage: https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/mobile-android-design
+  installName: mobile-android-design
+  # Install methods from the author's README (they install the latest version, not the pinned commit).
+  install:
+    - label: skills.sh CLI
+      commands: npx skills add wshobson/agents --skill mobile-android-design
+    - label: Claude Code plugin marketplace
+      commands: |-
+        /plugin marketplace add wshobson/agents
+        /plugin install ui-design@claude-code-workflows
+      note: Installs the ui-design plugin, which includes mobile-android-design. Run
+        these inside Claude Code.
+  commit: c96b5f6552dba32e4492307493ee613581430715
+- id: tailwind-design-system
+  name: "Tailwind Design System"
+  author: wshobson
+  repo: https://github.com/wshobson/agents
+  path: plugins/frontend-mobile-development/skills/tailwind-design-system
+  license: MIT
+  homepage: https://github.com/wshobson/agents/tree/main/plugins/frontend-mobile-development/skills/tailwind-design-system
+  installName: tailwind-design-system
+  # Install methods from the author's README (they install the latest version, not the pinned commit).
+  install:
+    - label: skills.sh CLI
+      commands: npx skills add wshobson/agents --skill tailwind-design-system
+    - label: Claude Code plugin marketplace
+      commands: |-
+        /plugin marketplace add wshobson/agents
+        /plugin install frontend-mobile-development@claude-code-workflows
+      note: Installs the frontend-mobile-development plugin, which includes
+        tailwind-design-system. Run these inside Claude Code.
+  commit: c96b5f6552dba32e4492307493ee613581430715

@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-11-26T01:41:14.930Z",
-  "lastGeneratedAt": "2026-11-18T00:51:43.648Z",
+  "builtAt": "2026-12-01T17:45:49.586Z",
+  "lastGeneratedAt": "2026-12-01T17:30:56.102Z",
   "models": [
     "claude-opus-5-5"
   ],
@@ -9,8 +9,8 @@
     "mobile-app"
   ],
   "totals": {
-    "calls": 1770,
-    "costUsd": 594.0281
+    "calls": 1845,
+    "costUsd": 618.62
   },
   "briefs": [
     {
@@ -3729,6 +3729,181 @@
         "starsAt": "2026-11-08T21:31:29.664Z"
       },
       "isBaseline": false
+    },
+    {
+      "id": "emil-gestures",
+      "name": "Gestures",
+      "author": "emilkowalski",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught ",
+      "repo": "https://github.com/emilkowalski/skills",
+      "homepage": "https://github.com/emilkowalski/skills/tree/main/skills/gestures",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "license": "MIT",
+      "path": "skills/gestures",
+      "installName": "gestures",
+      "usage": null,
+      "workflow": null,
+      "install": [
+        {
+          "label": "skills.sh CLI",
+          "commands": "npx skills add emilkowalski/skills --skill gestures",
+          "note": null
+        }
+      ],
+      "referencesInlined": false,
+      "github": {
+        "owner": "emilkowalski",
+        "ownerName": "Emil Kowalski",
+        "ownerUrl": "https://github.com/emilkowalski",
+        "avatar": "/avatars/emilkowalski.png",
+        "stars": 54804,
+        "starsAt": "2026-11-08T21:31:29.193Z"
+      },
+      "isBaseline": false
+    },
+    {
+      "id": "responsive-design",
+      "name": "Responsive Design",
+      "author": "wshobson",
+      "description": "Implement modern responsive layouts using container queries, fluid typography, CSS Grid, and mobile-first breakpoint strategies. Use when building adaptive interfaces, implementing fluid layouts, or creating component-level responsive behavior.",
+      "repo": "https://github.com/wshobson/agents",
+      "homepage": "https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/responsive-design",
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "license": "MIT",
+      "path": "plugins/ui-design/skills/responsive-design",
+      "installName": "responsive-design",
+      "usage": null,
+      "workflow": null,
+      "install": [
+        {
+          "label": "skills.sh CLI",
+          "commands": "npx skills add wshobson/agents --skill responsive-design",
+          "note": null
+        },
+        {
+          "label": "Claude Code plugin marketplace",
+          "commands": "/plugin marketplace add wshobson/agents\n/plugin install ui-design@claude-code-workflows",
+          "note": "Installs the ui-design plugin, which includes responsive-design. Run these inside Claude Code."
+        }
+      ],
+      "referencesInlined": true,
+      "github": {
+        "owner": "wshobson",
+        "ownerName": "Seth Hobson",
+        "ownerUrl": "https://github.com/wshobson",
+        "avatar": "/avatars/wshobson.png",
+        "stars": 42315,
+        "starsAt": "2026-11-08T21:31:28.151Z"
+      },
+      "isBaseline": false
+    },
+    {
+      "id": "web-component-design",
+      "name": "Web Component Design",
+      "author": "wshobson",
+      "description": "Master React, Vue, and Svelte component patterns including CSS-in-JS, composition strategies, and reusable component architecture. Use when building UI component libraries, designing component APIs, or implementing frontend design systems.",
+      "repo": "https://github.com/wshobson/agents",
+      "homepage": "https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/web-component-design",
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "license": "MIT",
+      "path": "plugins/ui-design/skills/web-component-design",
+      "installName": "web-component-design",
+      "usage": null,
+      "workflow": null,
+      "install": [
+        {
+          "label": "skills.sh CLI",
+          "commands": "npx skills add wshobson/agents --skill web-component-design",
+          "note": null
+        },
+        {
+          "label": "Claude Code plugin marketplace",
+          "commands": "/plugin marketplace add wshobson/agents\n/plugin install ui-design@claude-code-workflows",
+          "note": "Installs the ui-design plugin, which includes web-component-design. Run these inside Claude Code."
+        }
+      ],
+      "referencesInlined": false,
+      "github": {
+        "owner": "wshobson",
+        "ownerName": "Seth Hobson",
+        "ownerUrl": "https://github.com/wshobson",
+        "avatar": "/avatars/wshobson.png",
+        "stars": 42315,
+        "starsAt": "2026-11-08T21:31:28.151Z"
+      },
+      "isBaseline": false
+    },
+    {
+      "id": "mobile-android-design",
+      "name": "Mobile Android Design",
+      "author": "wshobson",
+      "description": "Master Material Design 3 and Jetpack Compose patterns for building native Android apps. Use when designing Android interfaces, implementing Compose UI, or following Google's Material Design guidelines.",
+      "repo": "https://github.com/wshobson/agents",
+      "homepage": "https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/mobile-android-design",
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "license": "MIT",
+      "path": "plugins/ui-design/skills/mobile-android-design",
+      "installName": "mobile-android-design",
+      "usage": null,
+      "workflow": null,
+      "install": [
+        {
+          "label": "skills.sh CLI",
+          "commands": "npx skills add wshobson/agents --skill mobile-android-design",
+          "note": null
+        },
+        {
+          "label": "Claude Code plugin marketplace",
+          "commands": "/plugin marketplace add wshobson/agents\n/plugin install ui-design@claude-code-workflows",
+          "note": "Installs the ui-design plugin, which includes mobile-android-design. Run these inside Claude Code."
+        }
+      ],
+      "referencesInlined": true,
+      "github": {
+        "owner": "wshobson",
+        "ownerName": "Seth Hobson",
+        "ownerUrl": "https://github.com/wshobson",
+        "avatar": "/avatars/wshobson.png",
+        "stars": 42315,
+        "starsAt": "2026-11-08T21:31:28.151Z"
+      },
+      "isBaseline": false
+    },
+    {
+      "id": "tailwind-design-system",
+      "name": "Tailwind Design System",
+      "author": "wshobson",
+      "description": "Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns.",
+      "repo": "https://github.com/wshobson/agents",
+      "homepage": "https://github.com/wshobson/agents/tree/main/plugins/frontend-mobile-development/skills/tailwind-design-system",
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "license": "MIT",
+      "path": "plugins/frontend-mobile-development/skills/tailwind-design-system",
+      "installName": "tailwind-design-system",
+      "usage": null,
+      "workflow": null,
+      "install": [
+        {
+          "label": "skills.sh CLI",
+          "commands": "npx skills add wshobson/agents --skill tailwind-design-system",
+          "note": null
+        },
+        {
+          "label": "Claude Code plugin marketplace",
+          "commands": "/plugin marketplace add wshobson/agents\n/plugin install frontend-mobile-development@claude-code-workflows",
+          "note": "Installs the frontend-mobile-development plugin, which includes tailwind-design-system. Run these inside Claude Code."
+        }
+      ],
+      "referencesInlined": true,
+      "github": {
+        "owner": "wshobson",
+        "ownerName": "Seth Hobson",
+        "ownerUrl": "https://github.com/wshobson",
+        "avatar": "/avatars/wshobson.png",
+        "stars": 42315,
+        "starsAt": "2026-11-08T21:31:28.151Z"
+      },
+      "isBaseline": false
     }
   ],
   "runs": {
@@ -4632,6 +4807,47 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/dashboard/emil-design-eng/run-3/",
           "v": "5da460f5",
+          "hasShots": true
+        }
+      ],
+      "emil-gestures": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:57:47.344Z",
+          "costUsd": 0.33219,
+          "outputTokens": 16225,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/emil-gestures/run-1/",
+          "v": "aec2588e",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:58:10.479Z",
+          "costUsd": 0.61083,
+          "outputTokens": 30268,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/emil-gestures/run-2/",
+          "v": "45ceb6b6",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:58:19.702Z",
+          "costUsd": 0.43539,
+          "outputTokens": 21497,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/emil-gestures/run-3/",
+          "v": "9086d6be",
           "hasShots": true
         }
       ],
@@ -8243,6 +8459,47 @@
           "hasShots": true
         }
       ],
+      "mobile-android-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:18:54.860Z",
+          "costUsd": 0.4897,
+          "outputTokens": 24086,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/mobile-android-design/run-1/",
+          "v": "127c6854",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:19:07.039Z",
+          "costUsd": 0.40969,
+          "outputTokens": 20196,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/mobile-android-design/run-2/",
+          "v": "ac338c0e",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:20:34.081Z",
+          "costUsd": 0.41752,
+          "outputTokens": 20588,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/mobile-android-design/run-3/",
+          "v": "e84d8697",
+          "hasShots": true
+        }
+      ],
       "platform-design-web": [
         {
           "run": 1,
@@ -8363,6 +8620,88 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/dashboard/prototyper-build-primitive/run-3/",
           "v": "54e2fe61",
+          "hasShots": true
+        }
+      ],
+      "responsive-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:59:23.604Z",
+          "costUsd": 0.40418,
+          "outputTokens": 19801,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/responsive-design/run-1/",
+          "v": "8f49ad8e",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:59:57.402Z",
+          "costUsd": 0.42014,
+          "outputTokens": 20714,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/responsive-design/run-2/",
+          "v": "8cf0c2ea",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:01:11.324Z",
+          "costUsd": 0.33656,
+          "outputTokens": 16534,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/responsive-design/run-3/",
+          "v": "91c7dfce",
+          "hasShots": true
+        }
+      ],
+      "tailwind-design-system": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:20:58.032Z",
+          "costUsd": 0.40463,
+          "outputTokens": 19813,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/tailwind-design-system/run-1/",
+          "v": "90a8c749",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:21:41.564Z",
+          "costUsd": 0.34188,
+          "outputTokens": 16787,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/tailwind-design-system/run-2/",
+          "v": "7bf8cd4e",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:21:59.688Z",
+          "costUsd": 0.49677,
+          "outputTokens": 24532,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/tailwind-design-system/run-3/",
+          "v": "081bb869",
           "hasShots": true
         }
       ],
@@ -8527,6 +8866,47 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/dashboard/uupm-banner-design/run-3/",
           "v": "f86b7999",
+          "hasShots": true
+        }
+      ],
+      "web-component-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:01:54.258Z",
+          "costUsd": 0.33154,
+          "outputTokens": 16198,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/web-component-design/run-1/",
+          "v": "134ef078",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:02:18.961Z",
+          "costUsd": 0.43321,
+          "outputTokens": 21392,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/web-component-design/run-2/",
+          "v": "5d8a5117",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:02:38.767Z",
+          "costUsd": 0.44493,
+          "outputTokens": 21977,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/dashboard/web-component-design/run-3/",
+          "v": "fabbfb25",
           "hasShots": true
         }
       ],
@@ -9472,6 +9852,47 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/mobile-app/emil-design-eng/run-3/",
           "v": "b0b8a3af",
+          "hasShots": true
+        }
+      ],
+      "emil-gestures": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:03:19.206Z",
+          "costUsd": 0.27625,
+          "outputTokens": 13425,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/emil-gestures/run-1/",
+          "v": "f8171f6f",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:04:02.008Z",
+          "costUsd": 0.23001,
+          "outputTokens": 11226,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/emil-gestures/run-2/",
+          "v": "1c3edf39",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:05:02.191Z",
+          "costUsd": 0.3274,
+          "outputTokens": 16098,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/emil-gestures/run-3/",
+          "v": "15890ea4",
           "hasShots": true
         }
       ],
@@ -13083,6 +13504,47 @@
           "hasShots": true
         }
       ],
+      "mobile-android-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:23:11.682Z",
+          "costUsd": 0.33211,
+          "outputTokens": 16204,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/mobile-android-design/run-1/",
+          "v": "9a432baa",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:23:27.953Z",
+          "costUsd": 0.28023,
+          "outputTokens": 13720,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/mobile-android-design/run-2/",
+          "v": "5b2e1fe0",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:23:47.209Z",
+          "costUsd": 0.30831,
+          "outputTokens": 15126,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/mobile-android-design/run-3/",
+          "v": "5a3a7a08",
+          "hasShots": true
+        }
+      ],
       "platform-design-web": [
         {
           "run": 1,
@@ -13203,6 +13665,88 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/mobile-app/prototyper-build-primitive/run-3/",
           "v": "b9b4a52b",
+          "hasShots": true
+        }
+      ],
+      "responsive-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:05:08.057Z",
+          "costUsd": 0.15004,
+          "outputTokens": 7096,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/responsive-design/run-1/",
+          "v": "a486f375",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:05:30.318Z",
+          "costUsd": 0.33422,
+          "outputTokens": 16418,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/responsive-design/run-2/",
+          "v": "65b784db",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:05:35.102Z",
+          "costUsd": 0.23356,
+          "outputTokens": 11384,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/responsive-design/run-3/",
+          "v": "19cb05cd",
+          "hasShots": true
+        }
+      ],
+      "tailwind-design-system": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:25:00.770Z",
+          "costUsd": 0.16209,
+          "outputTokens": 7684,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/tailwind-design-system/run-1/",
+          "v": "47169e0e",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:25:10.763Z",
+          "costUsd": 0.261,
+          "outputTokens": 12745,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/tailwind-design-system/run-2/",
+          "v": "7f55185c",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:25:13.354Z",
+          "costUsd": 0.29148,
+          "outputTokens": 14267,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/tailwind-design-system/run-3/",
+          "v": "54569de9",
           "hasShots": true
         }
       ],
@@ -13367,6 +13911,47 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/mobile-app/uupm-banner-design/run-3/",
           "v": "8eccef85",
+          "hasShots": true
+        }
+      ],
+      "web-component-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:06:04.873Z",
+          "costUsd": 0.2126,
+          "outputTokens": 10249,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/web-component-design/run-1/",
+          "v": "601f4fbd",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:07:03.800Z",
+          "costUsd": 0.17979,
+          "outputTokens": 8720,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/web-component-design/run-2/",
+          "v": "92ba5dc2",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:07:07.841Z",
+          "costUsd": 0.19487,
+          "outputTokens": 9474,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/mobile-app/web-component-design/run-3/",
+          "v": "3be9be6a",
           "hasShots": true
         }
       ],
@@ -14312,6 +14897,47 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/saas-landing/emil-design-eng/run-3/",
           "v": "73daa153",
+          "hasShots": true
+        }
+      ],
+      "emil-gestures": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:53:46.169Z",
+          "costUsd": 0.42034,
+          "outputTokens": 19214,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/emil-gestures/run-1/",
+          "v": "29b82a29",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:53:46.179Z",
+          "costUsd": 0.32352,
+          "outputTokens": 14374,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/emil-gestures/run-2/",
+          "v": "3c02f6fc",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:53:46.180Z",
+          "costUsd": 0.22174,
+          "outputTokens": 10814,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/emil-gestures/run-3/",
+          "v": "ae027e00",
           "hasShots": true
         }
       ],
@@ -17923,6 +18549,47 @@
           "hasShots": true
         }
       ],
+      "mobile-android-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:16:39.557Z",
+          "costUsd": 0.41353,
+          "outputTokens": 18269,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/mobile-android-design/run-1/",
+          "v": "e8e04f69",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:16:39.561Z",
+          "costUsd": 0.40385,
+          "outputTokens": 17784,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/mobile-android-design/run-2/",
+          "v": "2d2fc016",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:16:39.562Z",
+          "costUsd": 0.32971,
+          "outputTokens": 14078,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/mobile-android-design/run-3/",
+          "v": "7886150e",
+          "hasShots": true
+        }
+      ],
       "platform-design-web": [
         {
           "run": 1,
@@ -18043,6 +18710,88 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/saas-landing/prototyper-build-primitive/run-3/",
           "v": "0930fd99",
+          "hasShots": true
+        }
+      ],
+      "responsive-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:53:46.181Z",
+          "costUsd": 0.36295,
+          "outputTokens": 15543,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/responsive-design/run-1/",
+          "v": "8452b0ba",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:55:10.828Z",
+          "costUsd": 0.39411,
+          "outputTokens": 19411,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/responsive-design/run-2/",
+          "v": "bd0096c0",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:55:37.062Z",
+          "costUsd": 0.35732,
+          "outputTokens": 17572,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/responsive-design/run-3/",
+          "v": "6884c9a2",
+          "hasShots": true
+        }
+      ],
+      "tailwind-design-system": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:16:39.563Z",
+          "costUsd": 0.46773,
+          "outputTokens": 20252,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/tailwind-design-system/run-1/",
+          "v": "a153a20b",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:18:26.130Z",
+          "costUsd": 0.35255,
+          "outputTokens": 17320,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/tailwind-design-system/run-2/",
+          "v": "955f2745",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:18:54.306Z",
+          "costUsd": 0.34452,
+          "outputTokens": 16919,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/tailwind-design-system/run-3/",
+          "v": "521870d5",
           "hasShots": true
         }
       ],
@@ -18207,6 +18956,47 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/saas-landing/uupm-banner-design/run-3/",
           "v": "c9d0fc0b",
+          "hasShots": true
+        }
+      ],
+      "web-component-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:55:43.302Z",
+          "costUsd": 0.42117,
+          "outputTokens": 19455,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/web-component-design/run-1/",
+          "v": "4b52d3ba",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:56:15.864Z",
+          "costUsd": 0.33547,
+          "outputTokens": 16506,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/web-component-design/run-2/",
+          "v": "0c3a89fb",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T16:57:33.553Z",
+          "costUsd": 0.29886,
+          "outputTokens": 14675,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/saas-landing/web-component-design/run-3/",
+          "v": "c635e424",
           "hasShots": true
         }
       ],
@@ -19152,6 +19942,47 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/signup-form/emil-design-eng/run-3/",
           "v": "af9cb4bd",
+          "hasShots": true
+        }
+      ],
+      "emil-gestures": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:07:24.790Z",
+          "costUsd": 0.27265,
+          "outputTokens": 13247,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/emil-gestures/run-1/",
+          "v": "ed02635f",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:07:40.820Z",
+          "costUsd": 0.23315,
+          "outputTokens": 11384,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/emil-gestures/run-2/",
+          "v": "e13ed53d",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:08:14.373Z",
+          "costUsd": 0.2718,
+          "outputTokens": 13316,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/emil-gestures/run-3/",
+          "v": "70aa23ba",
           "hasShots": true
         }
       ],
@@ -22763,6 +23594,47 @@
           "hasShots": true
         }
       ],
+      "mobile-android-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:25:42.784Z",
+          "costUsd": 0.26844,
+          "outputTokens": 13020,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/mobile-android-design/run-1/",
+          "v": "6bdc21c0",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:26:00.750Z",
+          "costUsd": 0.20008,
+          "outputTokens": 9716,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/mobile-android-design/run-2/",
+          "v": "9fee4057",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:26:48.275Z",
+          "costUsd": 0.22178,
+          "outputTokens": 10800,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/mobile-android-design/run-3/",
+          "v": "37d7da66",
+          "hasShots": true
+        }
+      ],
       "platform-design-web": [
         {
           "run": 1,
@@ -22883,6 +23755,88 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/signup-form/prototyper-build-primitive/run-3/",
           "v": "261bbe4d",
+          "hasShots": true
+        }
+      ],
+      "responsive-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:08:23.058Z",
+          "costUsd": 0.18149,
+          "outputTokens": 8670,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/responsive-design/run-1/",
+          "v": "5cd544b7",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:09:03.061Z",
+          "costUsd": 0.24293,
+          "outputTokens": 11854,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/responsive-design/run-2/",
+          "v": "1ae7cbaf",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:09:06.823Z",
+          "costUsd": 0.26538,
+          "outputTokens": 12975,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/responsive-design/run-3/",
+          "v": "5d77aa97",
+          "hasShots": true
+        }
+      ],
+      "tailwind-design-system": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:27:00.311Z",
+          "costUsd": 0.31397,
+          "outputTokens": 15280,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/tailwind-design-system/run-1/",
+          "v": "f8e180ff",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:27:13.419Z",
+          "costUsd": 0.3199,
+          "outputTokens": 15688,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/tailwind-design-system/run-2/",
+          "v": "fba769d5",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:27:19.554Z",
+          "costUsd": 0.25349,
+          "outputTokens": 12367,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/tailwind-design-system/run-3/",
+          "v": "3c764542",
           "hasShots": true
         }
       ],
@@ -23047,6 +24001,47 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/signup-form/uupm-banner-design/run-3/",
           "v": "cda2eaaa",
+          "hasShots": true
+        }
+      ],
+      "web-component-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:09:30.680Z",
+          "costUsd": 0.20464,
+          "outputTokens": 9849,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/web-component-design/run-1/",
+          "v": "48bfed9d",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:09:55.107Z",
+          "costUsd": 0.252,
+          "outputTokens": 12331,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/web-component-design/run-2/",
+          "v": "8bd96856",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:10:30.804Z",
+          "costUsd": 0.24925,
+          "outputTokens": 12195,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/signup-form/web-component-design/run-3/",
+          "v": "c1d5d7c5",
           "hasShots": true
         }
       ],
@@ -23992,6 +24987,47 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/skillarena-home/emil-design-eng/run-3/",
           "v": "73075ebc",
+          "hasShots": true
+        }
+      ],
+      "emil-gestures": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:10:44.313Z",
+          "costUsd": 0.39327,
+          "outputTokens": 19256,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/emil-gestures/run-1/",
+          "v": "bd0548f8",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:10:46.015Z",
+          "costUsd": 0.39858,
+          "outputTokens": 19655,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/emil-gestures/run-2/",
+          "v": "11d37321",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:11:29.006Z",
+          "costUsd": 0.37142,
+          "outputTokens": 18298,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/emil-gestures/run-3/",
+          "v": "b6947983",
           "hasShots": true
         }
       ],
@@ -27603,6 +28639,47 @@
           "hasShots": true
         }
       ],
+      "mobile-android-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:28:09.908Z",
+          "costUsd": 0.32946,
+          "outputTokens": 16050,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/mobile-android-design/run-1/",
+          "v": "69e8f9a4",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:28:50.968Z",
+          "costUsd": 0.3462,
+          "outputTokens": 17022,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/mobile-android-design/run-2/",
+          "v": "923e7795",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:28:51.431Z",
+          "costUsd": 0.43646,
+          "outputTokens": 21534,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/mobile-android-design/run-3/",
+          "v": "6f7ad05f",
+          "hasShots": true
+        }
+      ],
       "platform-design-web": [
         {
           "run": 1,
@@ -27723,6 +28800,88 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/skillarena-home/prototyper-build-primitive/run-3/",
           "v": "aaa610e0",
+          "hasShots": true
+        }
+      ],
+      "responsive-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:12:01.752Z",
+          "costUsd": 0.35444,
+          "outputTokens": 17294,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/responsive-design/run-1/",
+          "v": "e76dd090",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:13:13.170Z",
+          "costUsd": 0.25472,
+          "outputTokens": 12441,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/responsive-design/run-2/",
+          "v": "210b8339",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:13:23.496Z",
+          "costUsd": 0.31264,
+          "outputTokens": 15338,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/responsive-design/run-3/",
+          "v": "b7ab35db",
+          "hasShots": true
+        }
+      ],
+      "tailwind-design-system": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:29:06.720Z",
+          "costUsd": 0.42501,
+          "outputTokens": 20809,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/tailwind-design-system/run-1/",
+          "v": "47077b5d",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:30:13.235Z",
+          "costUsd": 0.44515,
+          "outputTokens": 21950,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/tailwind-design-system/run-2/",
+          "v": "be1063a7",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:30:56.102Z",
+          "costUsd": 0.37046,
+          "outputTokens": 18214,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/tailwind-design-system/run-3/",
+          "v": "04f1a389",
           "hasShots": true
         }
       ],
@@ -27887,6 +29046,47 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/skillarena-home/uupm-banner-design/run-3/",
           "v": "660d3482",
+          "hasShots": true
+        }
+      ],
+      "web-component-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:13:52.990Z",
+          "costUsd": 0.2801,
+          "outputTokens": 13603,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/web-component-design/run-1/",
+          "v": "fb8f6c03",
+          "hasShots": true
+        },
+        {
+          "run": 2,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:14:09.238Z",
+          "costUsd": 0.29392,
+          "outputTokens": 14425,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/web-component-design/run-2/",
+          "v": "afc55e78",
+          "hasShots": true
+        },
+        {
+          "run": 3,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:14:47.372Z",
+          "costUsd": 0.29854,
+          "outputTokens": 14658,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-home/web-component-design/run-3/",
+          "v": "591ceae4",
           "hasShots": true
         }
       ],
@@ -28262,6 +29462,21 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/skillarena-live/emil-design-eng/run-1/",
           "v": "fb67064a",
+          "hasShots": true
+        }
+      ],
+      "emil-gestures": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:40:50.761Z",
+          "costUsd": 0.31385,
+          "outputTokens": 13310,
+          "fullPageTruncated": true,
+          "base": "https://assets.skillarena.dev/runs/skillarena-live/emil-gestures/run-1/",
+          "v": "582bb4ab",
           "hasShots": true
         }
       ],
@@ -29585,6 +30800,21 @@
           "hasShots": true
         }
       ],
+      "mobile-android-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:40:50.767Z",
+          "costUsd": 0.33942,
+          "outputTokens": 13986,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-live/mobile-android-design/run-1/",
+          "v": "3347341e",
+          "hasShots": true
+        }
+      ],
       "platform-design-web": [
         {
           "run": 1,
@@ -29627,6 +30857,36 @@
           "fullPageTruncated": false,
           "base": "https://assets.skillarena.dev/runs/skillarena-live/prototyper-build-primitive/run-1/",
           "v": "3e3dcc00",
+          "hasShots": true
+        }
+      ],
+      "responsive-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:40:50.765Z",
+          "costUsd": 0.32869,
+          "outputTokens": 13250,
+          "fullPageTruncated": true,
+          "base": "https://assets.skillarena.dev/runs/skillarena-live/responsive-design/run-1/",
+          "v": "50d80517",
+          "hasShots": true
+        }
+      ],
+      "tailwind-design-system": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:42:29.882Z",
+          "costUsd": 0.36844,
+          "outputTokens": 14707,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-live/tailwind-design-system/run-1/",
+          "v": "debc1511",
           "hasShots": true
         }
       ],
@@ -29690,6 +30950,21 @@
           "hasShots": true
         }
       ],
+      "web-component-design": [
+        {
+          "run": 1,
+          "status": "ok",
+          "error": null,
+          "model": "claude-opus-5-5",
+          "generatedAt": "2026-12-01T17:40:50.766Z",
+          "costUsd": 0.3064,
+          "outputTokens": 13135,
+          "fullPageTruncated": false,
+          "base": "https://assets.skillarena.dev/runs/skillarena-live/web-component-design/run-1/",
+          "v": "dfbbc949",
+          "hasShots": true
+        }
+      ],
       "wshobson-wcag-audit-patterns": [
         {
           "run": 1,
@@ -29708,8 +30983,8 @@
     }
   },
   "liveTotals": {
-    "calls": 118,
-    "costUsd": 44.2963
+    "calls": 123,
+    "costUsd": 45.9531
   },
   "ext": {
     "gpt": {

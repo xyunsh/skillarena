@@ -1,0 +1,27 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "mobile-android-design",
+  "run": 3,
+  "model": "claude-opus-5-5",
+  "skillCommit": "c96b5f6552dba32e4492307493ee613581430715",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-01T17:23:47.209Z",
+  "inputTokens": 6011,
+  "outputTokens": 15126,
+  "costUsd": 0.30831,
+  "durationMs": 115575,
+  "status": "ok",
+  "error": null,
+  "stopReason": "end_turn",
+  "backend": "claude-cli",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-01T17:33:58.388Z",
+    "fullPageHeight": 900,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}
