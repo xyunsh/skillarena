@@ -20,5 +20,11 @@
     "fullPageHeight": 1172,
     "fullPageTruncated": false,
     "networkIdleTimedOut": false
+  },
+  "css": {
+    "bytes": 5867,
+    "rules": 69,
+    "classes": 28,
+    "singleUse": 16
   }
 }

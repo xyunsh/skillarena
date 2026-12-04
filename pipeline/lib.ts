@@ -72,6 +72,8 @@ export interface RunMeta {
   backend?: 'api' | 'claude-cli';
   /** For claude-cli: list-price estimate reported by the CLI; actual usage is billed to the subscription. */
   costIsEstimate?: boolean;
+  /** Custom CSS the page wrote itself (yarn css-stats): bytes in <style>, rule count, classes it defined and used, and how many of those are used on one element only. */
+  css?: CssStats;
   screenshots?: {
     takenAt: string;
     fullPageHeight: number;
@@ -132,6 +134,19 @@ export function loadBriefs(dir = BRIEFS_DIR): Brief[] {
 
 export function runDir(briefId: string, skillId: string, run: number) {
   return path.join(OUTPUT_DIR, briefId, skillId, `run-${run}`);
+}
+
+export interface CssStats { bytes: number; rules: number; classes: number; singleUse: number }
+
+/** Measures the CSS a generated page wrote itself. Regex-based (the HTML is untrusted and never executed here). */
+export function cssStats(html: string): CssStats {
+  const css = [...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/gi)].map((m) => m[1]).join('\n').replace(/\/\*[\s\S]*?\*\//g, '');
+  const defined = new Set([...css.matchAll(/\.(-?[_a-zA-Z][\w-]*)/g)].map((m) => m[1]));
+  const body = html.replace(/<style[\s\S]*?<\/style>/gi, '').replace(/<script[\s\S]*?<\/script>/gi, '');
+  const uses = new Map<string, number>();
+  for (const m of body.matchAll(/\bclass\s*=\s*"([^"]*)"/g)) for (const c of m[1].split(/\s+/).filter(Boolean)) uses.set(c, (uses.get(c) ?? 0) + 1);
+  const used = [...defined].filter((c) => uses.has(c));
+  return { bytes: Buffer.byteLength(css.trim()), rules: (css.match(/\{/g) ?? []).length, classes: used.length, singleUse: used.filter((c) => uses.get(c) === 1).length };
 }
 
 export function readMeta(dir: string): RunMeta | null {

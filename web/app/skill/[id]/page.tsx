@@ -6,7 +6,7 @@ import { ui } from '~/lib/copy';
 import {
     asset, authorNotes, briefs, commitUrl, compareUrl, extRunsFor, extSets, fmtDate, isMobileFirst, manifest, manualInstall, runsFor, shortSha, skillMdUrl, skills, sourceUrl, upstreamFor, type Run,
 } from '~/lib/data';
-import { skillHeadlineNote, skillSummary } from '~/lib/findings';
+import { skillCssNote, skillHeadlineNote, skillSummary } from '~/lib/findings';
 import { abs, meta } from '~/lib/seo';
 
 type Params = { params: Promise<{ id: string }> };
@@ -137,6 +137,7 @@ export default async function SkillPage({ params }: Params) {
     const vsHref = (briefId: string) => `/compare/?a=baseline&b=${skill.id}&brief=${briefId}`;
     const summary = skillSummary(skill.id);
     const headlineNote = skillHeadlineNote(skill.id);
+    const cssNote = skillCssNote(skill.id);
     const authorNote = authorNotes[skill.id];
 
     return (
@@ -271,6 +272,7 @@ export default async function SkillPage({ params }: Params) {
                         {summary} Output tokens show how much the model wrote, not whether the page is better. <a href="/about/#findings">How this compares across skills</a>
                     </p>
                     {headlineNote && <p>{headlineNote}</p>}
+                    {cssNote && <p>{cssNote}</p>}
                     {authorNote && (
                         <aside className="author-note" aria-label={`Note from ${authorNote.author}`}>
                             <h3>From the skill’s author</h3>

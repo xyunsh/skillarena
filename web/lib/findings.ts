@@ -171,6 +171,28 @@ export function skillSummary(skillId: string): string | null {
     );
 }
 
+/** Custom CSS per page and the share of a page's own classes that are used on a single element, across all briefs. */
+function cssOf(skillId: string) {
+    const css = briefs.flatMap((b) => runsFor(b.id, skillId).filter((r) => r.status === 'ok' && r.css).map((r) => r.css!));
+    if (!css.length) return null;
+    const classes = css.reduce((a, c) => a + c.classes, 0);
+    return { kb: mean(css.map((c) => c.bytes)) / 1024, single: classes ? css.reduce((a, c) => a + c.singleUse, 0) / classes : NaN };
+}
+const kb = (n: number) => `${n < 1 ? n.toFixed(1) : Math.round(n)} KB`;
+const pctOf = (r: number) => `${Math.round(r * 100)}%`;
+
+/** A sentence on how much CSS the skill's pages wrote themselves, next to no skill. Null for the baseline or when data is missing. */
+export function skillCssNote(skillId: string): string | null {
+    if (skillId === BASE) return null;
+    const mine = cssOf(skillId), base = cssOf(BASE);
+    if (!mine || !base) return null;
+    const single = Number.isNaN(mine.single) ? '' : `, and ${pctOf(mine.single)} of the classes a page defined for itself were used on just one element (no skill: ${pctOf(base.single)})`;
+    return (
+        `Pages with this skill wrote ${kb(mine.kb)} of their own CSS on average (no skill: ${kb(base.kb)})${single}. ` +
+        'Less custom CSS and fewer one-off classes usually mean the page leans on shared components or utility classes, which are easier to reuse across a real project. It says nothing about how the page looks.'
+    );
+}
+
 /** How this skill's pages relate to the common headline opening, for its page. Null when there is nothing to say. */
 export function skillHeadlineNote(skillId: string): string | null {
     const h = headlineFinding;

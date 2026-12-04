@@ -28,5 +28,11 @@
     "fix-baseline-append-v1",
     "thumb-live-v2",
     "logo-home-link-v1"
-  ]
+  ],
+  "css": {
+    "bytes": 15270,
+    "rules": 145,
+    "classes": 37,
+    "singleUse": 28
+  }
 }

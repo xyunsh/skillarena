@@ -15,5 +15,11 @@
   "error": null,
   "stopReason": null,
   "backend": "codex-exec",
-  "costIsEstimate": true
+  "costIsEstimate": true,
+  "css": {
+    "bytes": 13573,
+    "rules": 215,
+    "classes": 69,
+    "singleUse": 43
+  }
 }

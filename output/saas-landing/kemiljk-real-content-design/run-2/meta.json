@@ -23,5 +23,11 @@
     "scrolledForReveal": true,
     "hiddenAfterScroll": 0,
     "blockedRequests": []
+  },
+  "css": {
+    "bytes": 11576,
+    "rules": 142,
+    "classes": 62,
+    "singleUse": 38
   }
 }

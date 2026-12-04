@@ -24,5 +24,11 @@
     "hiddenAfterScroll": 0,
     "blockedRequests": []
   },
-  "note": "Rerun: the first call (2026-11-08) returned only a 161-character \"can't continue\" message after 406 tokens and was mislabelled as truncated; the skill never got a real attempt. Only this run was regenerated."
+  "note": "Rerun: the first call (2026-11-08) returned only a 161-character \"can't continue\" message after 406 tokens and was mislabelled as truncated; the skill never got a real attempt. Only this run was regenerated.",
+  "css": {
+    "bytes": 9964,
+    "rules": 93,
+    "classes": 34,
+    "singleUse": 31
+  }
 }

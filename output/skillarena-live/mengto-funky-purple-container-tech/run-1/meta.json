@@ -27,5 +27,11 @@
   "patches": [
     "thumb-live-v2",
     "logo-home-link-v1"
-  ]
+  ],
+  "css": {
+    "bytes": 15983,
+    "rules": 167,
+    "classes": 55,
+    "singleUse": 37
+  }
 }

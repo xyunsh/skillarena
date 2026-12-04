@@ -21,6 +21,8 @@ export interface ManifestRun {
   generatedAt: string;
   costUsd: number;
   outputTokens: number;
+  /** Custom CSS the page wrote itself (meta.css), null before yarn css-stats has run. */
+  css: RunMeta['css'] | null;
   fullPageTruncated: boolean;
   /** Base URL path, e.g. /runs/saas-landing/baseline/run-1/ — null when nothing is publishable. */
   base: string | null;
@@ -167,6 +169,7 @@ export async function buildManifest({ readyOnly = false }: { readyOnly?: boolean
       generatedAt: meta.generatedAt,
       costUsd: meta.costUsd,
       outputTokens: meta.outputTokens,
+      css: meta.css ?? null,
       fullPageTruncated: meta.screenshots?.fullPageTruncated ?? false,
       base,
       v: createHash('sha256').update(`${meta.generatedAt}|${meta.screenshots?.takenAt ?? ''}`).digest('hex').slice(0, 8),
@@ -207,6 +210,7 @@ export async function buildManifest({ readyOnly = false }: { readyOnly?: boolean
         generatedAt: meta.generatedAt,
         costUsd: meta.costUsd,
         outputTokens: meta.outputTokens,
+        css: meta.css ?? null,
         fullPageTruncated: meta.screenshots?.fullPageTruncated ?? false,
         base,
         v: createHash('sha256').update(`${meta.generatedAt}|${meta.screenshots?.takenAt ?? ''}`).digest('hex').slice(0, 8),

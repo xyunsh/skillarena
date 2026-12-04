@@ -16,6 +16,7 @@
   "scripts": {
     "build": "yarn workspace skillarena-web build",
     "contract:check": "tsx contract/check.ts",
+    "css-stats": "tsx pipeline/css-stats.ts",
     "dev": "yarn workspace skillarena-web dev",
     "discover": "tsx pipeline/discover.ts",
     "fetch-assets": "tsx pipeline/fetch-assets.ts",

@@ -26,6 +26,7 @@ export interface Run {
     generatedAt: string;
     costUsd: number;
     outputTokens: number;
+    css: { bytes: number; rules: number; classes: number; singleUse: number } | null;
     fullPageTruncated: boolean;
     base: string | null;
     v: string;

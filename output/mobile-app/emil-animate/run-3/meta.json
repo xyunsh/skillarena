@@ -22,5 +22,11 @@
     "networkIdleTimedOut": false,
     "scrolledForReveal": true,
     "hiddenAfterScroll": 0
+  },
+  "css": {
+    "bytes": 10387,
+    "rules": 91,
+    "classes": 24,
+    "singleUse": 18
   }
 }
