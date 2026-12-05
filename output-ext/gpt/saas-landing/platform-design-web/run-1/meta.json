@@ -21,5 +21,14 @@
     "rules": 167,
     "classes": 61,
     "singleUse": 40
+  },
+  "screenshots": {
+    "takenAt": "2026-12-05T00:20:07.887Z",
+    "fullPageHeight": 3772,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
   }
 }
