@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "gsap-core",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-05T03:31:21.348Z",
+  "inputTokens": 21189,
+  "outputTokens": 8832,
+  "costUsd": 0,
+  "durationMs": 183351,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-05T03:49:31.951Z",
+    "fullPageHeight": 1338,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

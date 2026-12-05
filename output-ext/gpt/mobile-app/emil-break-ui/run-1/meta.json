@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "emil-break-ui",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "c8a79627b59d72d764d6ab6f2c87c09a48169833",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-05T03:29:43.273Z",
+  "inputTokens": 22982,
+  "outputTokens": 9463,
+  "costUsd": 0,
+  "durationMs": 194011,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-05T03:49:30.229Z",
+    "fullPageHeight": 994,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

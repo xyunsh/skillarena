@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T00:20:50.150Z",
+  "builtAt": "2026-12-05T03:50:49.586Z",
   "lastGeneratedAt": "2026-12-01T17:30:56.102Z",
   "models": [
     "claude-opus-5-5"
@@ -43601,6 +43601,70 @@
               "v": "d793a86a",
               "hasShots": true
             }
+          ],
+          "emil-break-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:26:29.259Z",
+              "costUsd": 0,
+              "outputTokens": 14626,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/emil-break-ui/run-1/",
+              "v": "e19fd5ef",
+              "hasShots": true
+            }
+          ],
+          "gsap-core": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:25:37.191Z",
+              "costUsd": 0,
+              "outputTokens": 11319,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/gsap-core/run-1/",
+              "v": "533f8e65",
+              "hasShots": true
+            }
+          ],
+          "gsap-plugins": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:28:17.996Z",
+              "costUsd": 0,
+              "outputTokens": 11124,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/gsap-plugins/run-1/",
+              "v": "add2fc62",
+              "hasShots": true
+            }
+          ],
+          "gsap-timeline": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:29:25.611Z",
+              "costUsd": 0,
+              "outputTokens": 11167,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/gsap-timeline/run-1/",
+              "v": "3c8d7644",
+              "hasShots": true
+            }
           ]
         },
         "mobile-app": {
@@ -44412,6 +44476,70 @@
               "fullPageTruncated": false,
               "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/platform-design-web/run-1/",
               "v": "fe513980",
+              "hasShots": true
+            }
+          ],
+          "emil-break-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:29:43.273Z",
+              "costUsd": 0,
+              "outputTokens": 9463,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/emil-break-ui/run-1/",
+              "v": "e0af4bd8",
+              "hasShots": true
+            }
+          ],
+          "gsap-core": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:31:21.348Z",
+              "costUsd": 0,
+              "outputTokens": 8832,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/gsap-core/run-1/",
+              "v": "0b5b1c70",
+              "hasShots": true
+            }
+          ],
+          "gsap-plugins": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:32:38.916Z",
+              "costUsd": 0,
+              "outputTokens": 9402,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/gsap-plugins/run-1/",
+              "v": "a63112e2",
+              "hasShots": true
+            }
+          ],
+          "gsap-timeline": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:32:49.767Z",
+              "costUsd": 0,
+              "outputTokens": 9024,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/gsap-timeline/run-1/",
+              "v": "dbd5ed92",
               "hasShots": true
             }
           ]
@@ -45227,6 +45355,70 @@
               "v": "eada3c8b",
               "hasShots": true
             }
+          ],
+          "emil-break-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:21:44.512Z",
+              "costUsd": 0,
+              "outputTokens": 11104,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/emil-break-ui/run-1/",
+              "v": "88ded208",
+              "hasShots": true
+            }
+          ],
+          "gsap-core": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:21:32.344Z",
+              "costUsd": 0,
+              "outputTokens": 10506,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/gsap-core/run-1/",
+              "v": "a6e77013",
+              "hasShots": true
+            }
+          ],
+          "gsap-plugins": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:21:04.034Z",
+              "costUsd": 0,
+              "outputTokens": 9074,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/gsap-plugins/run-1/",
+              "v": "a18c4183",
+              "hasShots": true
+            }
+          ],
+          "gsap-timeline": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:24:29.784Z",
+              "costUsd": 0,
+              "outputTokens": 10028,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/gsap-timeline/run-1/",
+              "v": "f9fa76f2",
+              "hasShots": true
+            }
           ]
         },
         "signup-form": {
@@ -46040,6 +46232,70 @@
               "v": "53145301",
               "hasShots": true
             }
+          ],
+          "emil-break-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:34:43.217Z",
+              "costUsd": 0,
+              "outputTokens": 9803,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/emil-break-ui/run-1/",
+              "v": "893a1394",
+              "hasShots": true
+            }
+          ],
+          "gsap-core": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:35:18.710Z",
+              "costUsd": 0,
+              "outputTokens": 7685,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/gsap-core/run-1/",
+              "v": "e841e87f",
+              "hasShots": true
+            }
+          ],
+          "gsap-plugins": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:35:15.997Z",
+              "costUsd": 0,
+              "outputTokens": 7003,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/gsap-plugins/run-1/",
+              "v": "9a52715e",
+              "hasShots": true
+            }
+          ],
+          "gsap-timeline": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:37:06.092Z",
+              "costUsd": 0,
+              "outputTokens": 6877,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/gsap-timeline/run-1/",
+              "v": "606714d8",
+              "hasShots": true
+            }
           ]
         },
         "skillarena-home": {
@@ -46838,6 +47094,70 @@
               "v": "ebf3133e",
               "hasShots": true
             }
+          ],
+          "emil-break-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:38:10.232Z",
+              "costUsd": 0,
+              "outputTokens": 8498,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/emil-break-ui/run-1/",
+              "v": "f5244ee8",
+              "hasShots": true
+            }
+          ],
+          "gsap-core": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:38:39.853Z",
+              "costUsd": 0,
+              "outputTokens": 9806,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/gsap-core/run-1/",
+              "v": "224d14f9",
+              "hasShots": true
+            }
+          ],
+          "gsap-plugins": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:39:31.246Z",
+              "costUsd": 0,
+              "outputTokens": 6952,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/gsap-plugins/run-1/",
+              "v": "b39ce644",
+              "hasShots": true
+            }
+          ],
+          "gsap-timeline": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:41:08.886Z",
+              "costUsd": 0,
+              "outputTokens": 8655,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/gsap-timeline/run-1/",
+              "v": "ff4548ef",
+              "hasShots": true
+            }
           ]
         }
       },
@@ -47575,6 +47895,70 @@
               "fullPageTruncated": false,
               "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/platform-design-web/run-1/",
               "v": "ef38000b",
+              "hasShots": true
+            }
+          ],
+          "emil-break-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:44:05.082Z",
+              "costUsd": 0,
+              "outputTokens": 8498,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/emil-break-ui/run-1/",
+              "v": "f75fb7ac",
+              "hasShots": true
+            }
+          ],
+          "gsap-core": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:43:48.666Z",
+              "costUsd": 0,
+              "outputTokens": 7615,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/gsap-core/run-1/",
+              "v": "e90959ba",
+              "hasShots": true
+            }
+          ],
+          "gsap-plugins": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:44:05.665Z",
+              "costUsd": 0,
+              "outputTokens": 8491,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/gsap-plugins/run-1/",
+              "v": "02404d56",
+              "hasShots": true
+            }
+          ],
+          "gsap-timeline": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-05T03:46:10.756Z",
+              "costUsd": 0,
+              "outputTokens": 6823,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/gsap-timeline/run-1/",
+              "v": "0cfb83ff",
               "hasShots": true
             }
           ]
