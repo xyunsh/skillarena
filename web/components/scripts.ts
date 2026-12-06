@@ -1,13 +1,14 @@
 // Inline page scripts (vanilla JS; pages ship no framework runtime, see scripts/strip-runtime.mjs).
 
-/** Cookie-free first-party analytics. Respects Do Not Track and Global Privacy Control. No API: a no-op. */
+/** Cookie-free first-party analytics. Respects Do Not Track and Global Privacy Control; skips automated browsers
+ *  (navigator.webdriver). No API: a no-op. */
 export const trackingScript = (api: string) => `(function () {
   try {
     var q = new URLSearchParams(location.search), ref = q.get('ref') || q.get('utm_source');
     if (ref && /^[a-z0-9._-]{1,40}$/i.test(ref)) sessionStorage.setItem('sa_ref', ref.toLowerCase());
     window.saRef = function () { try { return sessionStorage.getItem('sa_ref') || ''; } catch (e) { return ''; } };
     var api = ${JSON.stringify(api)};
-    var off = !api || navigator.doNotTrack === '1' || navigator.globalPrivacyControl;
+    var off = !api || navigator.doNotTrack === '1' || navigator.globalPrivacyControl || navigator.webdriver;
     var r = ''; try { r = document.referrer ? new URL(document.referrer).host : ''; } catch (e) {}
     if (r === location.host) r = '';
     window.saTrack = function (e, d) {

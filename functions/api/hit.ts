@@ -12,7 +12,9 @@
 import { clientIp, cleanRef, json, sha256, type Ctx } from '../_lib/common';
 
 const EVENTS = new Set(['view', 'copy_install', 'outbound', 'waitlist_signup', 'try_request', 'compare', 'live_open']);
+// Same rule as isBotUa in contract/index.ts (not imported here to keep the function free of zod).
 const BOT_RE = /bot|crawl|spider|slurp|preview|fetch|headless|lighthouse|monitor|curl|wget|python|axios|node-fetch|go-http/i;
+const BOT_UA_EXACT = ['Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36'];
 const str = (v: unknown, max: number) => (typeof v === 'string' ? v.slice(0, max) : '');
 const noContent = () => new Response(null, { status: 204, headers: { 'cache-control': 'no-store' } });
 
@@ -21,7 +23,7 @@ export const onRequestPost = async ({ request, env }: Ctx) => {
   const origin = request.headers.get('origin');
   if (origin && new URL(origin).host !== new URL(request.url).host) return json(403, { ok: false, error: 'bad_origin' });
   const ua = request.headers.get('user-agent') ?? '';
-  if (!ua || BOT_RE.test(ua)) return noContent();
+  if (!ua || BOT_RE.test(ua) || BOT_UA_EXACT.includes(ua)) return noContent();
 
   const raw = await request.text();
   if (raw.length > 2000) return noContent();

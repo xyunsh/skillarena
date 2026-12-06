@@ -36,6 +36,13 @@ export const ApiErrorResponse = z.object({ ok: z.literal(false), error: z.enum(A
 
 // ---- POST /hit -------------------------------------------------------------------------------------------
 
+/** User agents that are never counted: crawler keywords, plus exact signatures of automated traffic that
+ *  presents itself as an ordinary browser. Linux Chrome/156: rotating IPs, one page each, around the clock,
+ *  from 2026-12-01 (up to 156 hits a day). A real Linux user on Chrome 156 is dropped too; accepted. */
+export const BOT_UA_RE = /bot|crawl|spider|slurp|preview|fetch|headless|lighthouse|monitor|curl|wget|python|axios|node-fetch|go-http/i;
+export const BOT_UA_EXACT = ['Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36'];
+export const isBotUa = (ua: string) => !ua || BOT_UA_RE.test(ua) || BOT_UA_EXACT.includes(ua);
+
 /** Events the beacon may send. Anything else is ignored (204). */
 export const HIT_EVENTS = ['view', 'copy_install', 'outbound', 'waitlist_signup', 'try_request', 'compare', 'live_open', 'compare_add'] as const;
 /** Beacon body. Always answered with 204 (also when ignored: bots, bad JSON, rate limit, unknown event). */
