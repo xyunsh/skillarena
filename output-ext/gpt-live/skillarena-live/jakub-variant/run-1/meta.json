@@ -1,0 +1,32 @@
+{
+  "briefId": "skillarena-live",
+  "skillId": "jakub-variant",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "60bf140e43c98b248e6594487384ec967e89d98a",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-06T21:14:55.192Z",
+  "inputTokens": 21778,
+  "outputTokens": 9261,
+  "costUsd": 0,
+  "durationMs": 190511,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "patches": [
+    "thumb-live-v2",
+    "logo-home-link-v1"
+  ],
+  "screenshots": {
+    "takenAt": "2026-12-06T21:18:28.741Z",
+    "fullPageHeight": 29429,
+    "fullPageTruncated": true,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "ibelick-fixing-motion-performance",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "00db7d656719c399c091f3ea138c6f42a7fa4d98",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-06T21:04:25.035Z",
+  "inputTokens": 18514,
+  "outputTokens": 7455,
+  "costUsd": 0,
+  "durationMs": 156035,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-06T21:17:33.779Z",
+    "fullPageHeight": 1179,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

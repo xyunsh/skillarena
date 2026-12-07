@@ -1,0 +1,32 @@
+{
+  "briefId": "skillarena-live",
+  "skillId": "jakub-better-writing",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "60bf140e43c98b248e6594487384ec967e89d98a",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-06T21:14:38.714Z",
+  "inputTokens": 21231,
+  "outputTokens": 8420,
+  "costUsd": 0,
+  "durationMs": 174035,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "patches": [
+    "thumb-live-v2",
+    "logo-home-link-v1"
+  ],
+  "screenshots": {
+    "takenAt": "2026-12-06T21:18:17.240Z",
+    "fullPageHeight": 2329,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T03:50:49.586Z",
+  "builtAt": "2026-12-07T00:54:26.177Z",
   "lastGeneratedAt": "2026-12-01T17:30:56.102Z",
   "models": [
     "claude-opus-5-5"
@@ -43665,6 +43665,70 @@
               "v": "3c8d7644",
               "hasShots": true
             }
+          ],
+          "gsap-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T20:58:21.051Z",
+              "costUsd": 0,
+              "outputTokens": 12341,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/gsap-performance/run-1/",
+              "v": "b240db06",
+              "hasShots": true
+            }
+          ],
+          "jakub-better-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T20:58:49.433Z",
+              "costUsd": 0,
+              "outputTokens": 13497,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/jakub-better-writing/run-1/",
+              "v": "90a32290",
+              "hasShots": true
+            }
+          ],
+          "jakub-variant": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:00:47.484Z",
+              "costUsd": 0,
+              "outputTokens": 8803,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/jakub-variant/run-1/",
+              "v": "fe618d7a",
+              "hasShots": true
+            }
+          ],
+          "ibelick-fixing-motion-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:01:48.998Z",
+              "costUsd": 0,
+              "outputTokens": 10161,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/ibelick-fixing-motion-performance/run-1/",
+              "v": "821d8144",
+              "hasShots": true
+            }
           ]
         },
         "mobile-app": {
@@ -44540,6 +44604,70 @@
               "fullPageTruncated": false,
               "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/gsap-timeline/run-1/",
               "v": "dbd5ed92",
+              "hasShots": true
+            }
+          ],
+          "gsap-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:01:47.690Z",
+              "costUsd": 0,
+              "outputTokens": 8672,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/gsap-performance/run-1/",
+              "v": "67f79f83",
+              "hasShots": true
+            }
+          ],
+          "jakub-better-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:03:18.124Z",
+              "costUsd": 0,
+              "outputTokens": 7298,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/jakub-better-writing/run-1/",
+              "v": "750176b6",
+              "hasShots": true
+            }
+          ],
+          "jakub-variant": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:05:35.897Z",
+              "costUsd": 0,
+              "outputTokens": 11140,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/jakub-variant/run-1/",
+              "v": "66fd0659",
+              "hasShots": true
+            }
+          ],
+          "ibelick-fixing-motion-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:04:25.035Z",
+              "costUsd": 0,
+              "outputTokens": 7455,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/ibelick-fixing-motion-performance/run-1/",
+              "v": "931f5636",
               "hasShots": true
             }
           ]
@@ -45419,6 +45547,70 @@
               "v": "f9fa76f2",
               "hasShots": true
             }
+          ],
+          "gsap-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T20:54:08.961Z",
+              "costUsd": 0,
+              "outputTokens": 10048,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/gsap-performance/run-1/",
+              "v": "f25e30a5",
+              "hasShots": true
+            }
+          ],
+          "jakub-better-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T20:54:14.496Z",
+              "costUsd": 0,
+              "outputTokens": 10354,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/jakub-better-writing/run-1/",
+              "v": "a041ddb2",
+              "hasShots": true
+            }
+          ],
+          "jakub-variant": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T20:53:58.681Z",
+              "costUsd": 0,
+              "outputTokens": 9552,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/jakub-variant/run-1/",
+              "v": "910ea034",
+              "hasShots": true
+            }
+          ],
+          "ibelick-fixing-motion-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T20:57:46.622Z",
+              "costUsd": 0,
+              "outputTokens": 11067,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/ibelick-fixing-motion-performance/run-1/",
+              "v": "b30845c1",
+              "hasShots": true
+            }
           ]
         },
         "signup-form": {
@@ -46296,6 +46488,70 @@
               "v": "606714d8",
               "hasShots": true
             }
+          ],
+          "gsap-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:05:55.609Z",
+              "costUsd": 0,
+              "outputTokens": 7642,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/gsap-performance/run-1/",
+              "v": "5e3c7d4d",
+              "hasShots": true
+            }
+          ],
+          "jakub-better-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:06:37.550Z",
+              "costUsd": 0,
+              "outputTokens": 6381,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/jakub-better-writing/run-1/",
+              "v": "2e54fb0b",
+              "hasShots": true
+            }
+          ],
+          "jakub-variant": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:08:09.911Z",
+              "costUsd": 0,
+              "outputTokens": 7421,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/jakub-variant/run-1/",
+              "v": "4660dda9",
+              "hasShots": true
+            }
+          ],
+          "ibelick-fixing-motion-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:08:42.097Z",
+              "costUsd": 0,
+              "outputTokens": 8071,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/ibelick-fixing-motion-performance/run-1/",
+              "v": "6226e468",
+              "hasShots": true
+            }
           ]
         },
         "skillarena-home": {
@@ -47158,6 +47414,70 @@
               "v": "ff4548ef",
               "hasShots": true
             }
+          ],
+          "gsap-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:09:20.278Z",
+              "costUsd": 0,
+              "outputTokens": 7816,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/gsap-performance/run-1/",
+              "v": "c29fb016",
+              "hasShots": true
+            }
+          ],
+          "jakub-better-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:10:45.539Z",
+              "costUsd": 0,
+              "outputTokens": 7466,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/jakub-better-writing/run-1/",
+              "v": "a6c3fb7b",
+              "hasShots": true
+            }
+          ],
+          "jakub-variant": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:11:25.992Z",
+              "costUsd": 0,
+              "outputTokens": 7930,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/jakub-variant/run-1/",
+              "v": "88b61dd4",
+              "hasShots": true
+            }
+          ],
+          "ibelick-fixing-motion-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:11:43.612Z",
+              "costUsd": 0,
+              "outputTokens": 6908,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/ibelick-fixing-motion-performance/run-1/",
+              "v": "80025492",
+              "hasShots": true
+            }
           ]
         }
       },
@@ -47959,6 +48279,70 @@
               "fullPageTruncated": false,
               "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/gsap-timeline/run-1/",
               "v": "0cfb83ff",
+              "hasShots": true
+            }
+          ],
+          "gsap-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:14:18.922Z",
+              "costUsd": 0,
+              "outputTokens": 7402,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/gsap-performance/run-1/",
+              "v": "7a5a72ce",
+              "hasShots": true
+            }
+          ],
+          "jakub-better-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:14:38.714Z",
+              "costUsd": 0,
+              "outputTokens": 8420,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/jakub-better-writing/run-1/",
+              "v": "a167d22b",
+              "hasShots": true
+            }
+          ],
+          "jakub-variant": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:14:55.192Z",
+              "costUsd": 0,
+              "outputTokens": 9261,
+              "css": null,
+              "fullPageTruncated": true,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/jakub-variant/run-1/",
+              "v": "278d593b",
+              "hasShots": true
+            }
+          ],
+          "ibelick-fixing-motion-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-06T21:17:06.013Z",
+              "costUsd": 0,
+              "outputTokens": 8090,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/ibelick-fixing-motion-performance/run-1/",
+              "v": "895660f5",
               "hasShots": true
             }
           ]

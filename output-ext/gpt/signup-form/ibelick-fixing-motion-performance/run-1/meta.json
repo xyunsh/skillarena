@@ -1,0 +1,28 @@
+{
+  "briefId": "signup-form",
+  "skillId": "ibelick-fixing-motion-performance",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "00db7d656719c399c091f3ea138c6f42a7fa4d98",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-06T21:08:42.097Z",
+  "inputTokens": 18509,
+  "outputTokens": 8071,
+  "costUsd": 0,
+  "durationMs": 166487,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-06T21:17:53.082Z",
+    "fullPageHeight": 1131,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

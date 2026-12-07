@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "jakub-variant",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "60bf140e43c98b248e6594487384ec967e89d98a",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-06T21:05:35.897Z",
+  "inputTokens": 20761,
+  "outputTokens": 11140,
+  "costUsd": 0,
+  "durationMs": 228205,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-06T21:17:39.387Z",
+    "fullPageHeight": 924,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

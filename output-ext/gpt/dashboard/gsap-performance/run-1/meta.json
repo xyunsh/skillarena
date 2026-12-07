@@ -1,0 +1,28 @@
+{
+  "briefId": "dashboard",
+  "skillId": "gsap-performance",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-06T20:58:21.051Z",
+  "inputTokens": 18310,
+  "outputTokens": 12341,
+  "costUsd": 0,
+  "durationMs": 252088,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-06T21:17:27.634Z",
+    "fullPageHeight": 1349,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

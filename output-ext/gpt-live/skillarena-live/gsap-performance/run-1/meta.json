@@ -1,0 +1,32 @@
+{
+  "briefId": "skillarena-live",
+  "skillId": "gsap-performance",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-06T21:14:18.922Z",
+  "inputTokens": 19336,
+  "outputTokens": 7402,
+  "costUsd": 0,
+  "durationMs": 154247,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "patches": [
+    "thumb-live-v2",
+    "logo-home-link-v1"
+  ],
+  "screenshots": {
+    "takenAt": "2026-12-06T21:18:17.206Z",
+    "fullPageHeight": 2518,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

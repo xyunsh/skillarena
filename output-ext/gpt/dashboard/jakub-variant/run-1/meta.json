@@ -1,0 +1,28 @@
+{
+  "briefId": "dashboard",
+  "skillId": "jakub-variant",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "60bf140e43c98b248e6594487384ec967e89d98a",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-06T21:00:47.484Z",
+  "inputTokens": 20752,
+  "outputTokens": 8803,
+  "costUsd": 0,
+  "durationMs": 180859,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-06T21:17:32.812Z",
+    "fullPageHeight": 1356,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}
