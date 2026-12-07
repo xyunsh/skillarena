@@ -1,0 +1,28 @@
+{
+  "briefId": "saas-landing",
+  "skillId": "addy-performance",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-07T04:25:14.877Z",
+  "inputTokens": 22827,
+  "outputTokens": 8271,
+  "costUsd": 0,
+  "durationMs": 170021,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T05:08:28.783Z",
+    "fullPageHeight": 3097,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

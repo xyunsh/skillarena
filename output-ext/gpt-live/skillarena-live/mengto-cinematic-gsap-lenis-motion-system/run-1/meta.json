@@ -1,0 +1,32 @@
+{
+  "briefId": "skillarena-live",
+  "skillId": "mengto-cinematic-gsap-lenis-motion-system",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "5ea1661a0e05d82b054553daaa6baf6d0233c33c",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T07:36:28.345Z",
+  "inputTokens": 23035,
+  "outputTokens": 8734,
+  "costUsd": 0,
+  "durationMs": 179701,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "patches": [
+    "thumb-live-v2",
+    "logo-home-link-v1"
+  ],
+  "screenshots": {
+    "takenAt": "2026-12-07T07:44:09.330Z",
+    "fullPageHeight": 2826,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

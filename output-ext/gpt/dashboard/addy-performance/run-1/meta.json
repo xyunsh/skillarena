@@ -1,0 +1,28 @@
+{
+  "briefId": "dashboard",
+  "skillId": "addy-performance",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-07T04:36:41.879Z",
+  "inputTokens": 22816,
+  "outputTokens": 9941,
+  "costUsd": 0,
+  "durationMs": 202947,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T05:07:44.985Z",
+    "fullPageHeight": 1304,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "briefId": "signup-form",
+  "skillId": "mengto-beautiful-shadows",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "5ea1661a0e05d82b054553daaa6baf6d0233c33c",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T04:47:46.683Z",
+  "inputTokens": 18223,
+  "outputTokens": 6701,
+  "costUsd": 0,
+  "durationMs": 137922,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T05:08:56.864Z",
+    "fullPageHeight": 1134,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "briefId": "signup-form",
+  "skillId": "addy-accessibility",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-07T04:52:33.920Z",
+  "inputTokens": 24972,
+  "outputTokens": 6594,
+  "costUsd": 0,
+  "durationMs": 136159,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T05:08:50.571Z",
+    "fullPageHeight": 1190,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

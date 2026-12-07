@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "mengto-beautiful-shadows",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "5ea1661a0e05d82b054553daaa6baf6d0233c33c",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T04:39:14.098Z",
+  "inputTokens": 18228,
+  "outputTokens": 8656,
+  "costUsd": 0,
+  "durationMs": 177692,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T05:08:09.932Z",
+    "fullPageHeight": 1119,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

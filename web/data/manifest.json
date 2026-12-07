@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T04:09:23.950Z",
+  "builtAt": "2026-12-07T15:54:46.958Z",
   "lastGeneratedAt": "2026-12-01T17:30:56.102Z",
   "models": [
     "claude-opus-5-5"
@@ -43793,6 +43793,166 @@
               "v": "c70862ca",
               "hasShots": true
             }
+          ],
+          "mengto-editorial-tech": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:25:29.016Z",
+              "costUsd": 0,
+              "outputTokens": 8791,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-editorial-tech/run-1/",
+              "v": "9f82171c",
+              "hasShots": true
+            }
+          ],
+          "mengto-agency-grid-layout-minimal": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:25:07.770Z",
+              "costUsd": 0,
+              "outputTokens": 6928,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-agency-grid-layout-minimal/run-1/",
+              "v": "347aec94",
+              "hasShots": true
+            }
+          ],
+          "mengto-beautiful-shadows": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:29:00.597Z",
+              "costUsd": 0,
+              "outputTokens": 11423,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-beautiful-shadows/run-1/",
+              "v": "e8a9b755",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-scroll-storytelling": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:29:16.514Z",
+              "costUsd": 0,
+              "outputTokens": 11859,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-cinematic-scroll-storytelling/run-1/",
+              "v": "5629d6f5",
+              "hasShots": true
+            }
+          ],
+          "mengto-orange-clean-paper-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:29:21.965Z",
+              "costUsd": 0,
+              "outputTokens": 11404,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-orange-clean-paper-saas/run-1/",
+              "v": "f9da26b3",
+              "hasShots": true
+            }
+          ],
+          "mengto-skeuomorphic-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:33:18.930Z",
+              "costUsd": 0,
+              "outputTokens": 12625,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-skeuomorphic-ui/run-1/",
+              "v": "a453fd9b",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-gsap-lenis-motion-system": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:33:38.878Z",
+              "costUsd": 0,
+              "outputTokens": 12901,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-cinematic-gsap-lenis-motion-system/run-1/",
+              "v": "f96f2ae8",
+              "hasShots": true
+            }
+          ],
+          "mengto-tailwindcss": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:32:58.026Z",
+              "costUsd": 0,
+              "outputTokens": 10578,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-tailwindcss/run-1/",
+              "v": "0d876725",
+              "hasShots": true
+            }
+          ],
+          "addy-accessibility": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:36:16.404Z",
+              "costUsd": 0,
+              "outputTokens": 9693,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/addy-accessibility/run-1/",
+              "v": "acda2694",
+              "hasShots": true
+            }
+          ],
+          "addy-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:36:41.879Z",
+              "costUsd": 0,
+              "outputTokens": 9941,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/addy-performance/run-1/",
+              "v": "76b416f3",
+              "hasShots": true
+            }
           ]
         },
         "mobile-app": {
@@ -44796,6 +44956,166 @@
               "fullPageTruncated": false,
               "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-product-proof-saas/run-1/",
               "v": "89d5543f",
+              "hasShots": true
+            }
+          ],
+          "mengto-editorial-tech": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:36:04.734Z",
+              "costUsd": 0,
+              "outputTokens": 7066,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-editorial-tech/run-1/",
+              "v": "227640c4",
+              "hasShots": true
+            }
+          ],
+          "mengto-agency-grid-layout-minimal": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:38:08.746Z",
+              "costUsd": 0,
+              "outputTokens": 5996,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-agency-grid-layout-minimal/run-1/",
+              "v": "7d54f657",
+              "hasShots": true
+            }
+          ],
+          "mengto-beautiful-shadows": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:39:14.098Z",
+              "costUsd": 0,
+              "outputTokens": 8656,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-beautiful-shadows/run-1/",
+              "v": "c7799999",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-scroll-storytelling": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:39:31.001Z",
+              "costUsd": 0,
+              "outputTokens": 8227,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-cinematic-scroll-storytelling/run-1/",
+              "v": "7353ffac",
+              "hasShots": true
+            }
+          ],
+          "mengto-orange-clean-paper-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:41:24.373Z",
+              "costUsd": 0,
+              "outputTokens": 9539,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-orange-clean-paper-saas/run-1/",
+              "v": "db78ef8c",
+              "hasShots": true
+            }
+          ],
+          "mengto-skeuomorphic-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:42:15.848Z",
+              "costUsd": 0,
+              "outputTokens": 8865,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-skeuomorphic-ui/run-1/",
+              "v": "58d633b0",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-gsap-lenis-motion-system": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:42:42.105Z",
+              "costUsd": 0,
+              "outputTokens": 9343,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-cinematic-gsap-lenis-motion-system/run-1/",
+              "v": "73663e65",
+              "hasShots": true
+            }
+          ],
+          "mengto-tailwindcss": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:44:10.887Z",
+              "costUsd": 0,
+              "outputTokens": 8133,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-tailwindcss/run-1/",
+              "v": "4f1c917d",
+              "hasShots": true
+            }
+          ],
+          "addy-accessibility": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:44:37.517Z",
+              "costUsd": 0,
+              "outputTokens": 6873,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/addy-accessibility/run-1/",
+              "v": "d244a0e4",
+              "hasShots": true
+            }
+          ],
+          "addy-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:45:28.757Z",
+              "costUsd": 0,
+              "outputTokens": 8122,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/addy-performance/run-1/",
+              "v": "287201c4",
               "hasShots": true
             }
           ]
@@ -45803,6 +46123,166 @@
               "v": "553678ad",
               "hasShots": true
             }
+          ],
+          "mengto-editorial-tech": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:14:41.347Z",
+              "costUsd": 0,
+              "outputTokens": 8289,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-editorial-tech/run-1/",
+              "v": "cccc5098",
+              "hasShots": true
+            }
+          ],
+          "mengto-agency-grid-layout-minimal": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:14:33.734Z",
+              "costUsd": 0,
+              "outputTokens": 7894,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-agency-grid-layout-minimal/run-1/",
+              "v": "f3b82023",
+              "hasShots": true
+            }
+          ],
+          "mengto-beautiful-shadows": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:16:27.629Z",
+              "costUsd": 0,
+              "outputTokens": 13619,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-beautiful-shadows/run-1/",
+              "v": "b471c32f",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-scroll-storytelling": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:18:36.483Z",
+              "costUsd": 0,
+              "outputTokens": 11904,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-cinematic-scroll-storytelling/run-1/",
+              "v": "6dd8a36f",
+              "hasShots": true
+            }
+          ],
+          "mengto-orange-clean-paper-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:18:06.206Z",
+              "costUsd": 0,
+              "outputTokens": 10017,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-orange-clean-paper-saas/run-1/",
+              "v": "d0349e16",
+              "hasShots": true
+            }
+          ],
+          "mengto-skeuomorphic-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:19:57.354Z",
+              "costUsd": 0,
+              "outputTokens": 10230,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-skeuomorphic-ui/run-1/",
+              "v": "c4be50ca",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-gsap-lenis-motion-system": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:22:44.566Z",
+              "costUsd": 0,
+              "outputTokens": 13669,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-cinematic-gsap-lenis-motion-system/run-1/",
+              "v": "189a2a0f",
+              "hasShots": true
+            }
+          ],
+          "mengto-tailwindcss": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:22:24.853Z",
+              "costUsd": 0,
+              "outputTokens": 11195,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-tailwindcss/run-1/",
+              "v": "96254ee0",
+              "hasShots": true
+            }
+          ],
+          "addy-accessibility": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:22:28.741Z",
+              "costUsd": 0,
+              "outputTokens": 7172,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/addy-accessibility/run-1/",
+              "v": "a02221b1",
+              "hasShots": true
+            }
+          ],
+          "addy-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:25:14.877Z",
+              "costUsd": 0,
+              "outputTokens": 8271,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/addy-performance/run-1/",
+              "v": "784ae062",
+              "hasShots": true
+            }
           ]
         },
         "signup-form": {
@@ -46808,6 +47288,166 @@
               "v": "b4313d78",
               "hasShots": true
             }
+          ],
+          "mengto-editorial-tech": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:46:45.435Z",
+              "costUsd": 0,
+              "outputTokens": 7509,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-editorial-tech/run-1/",
+              "v": "cd1c1648",
+              "hasShots": true
+            }
+          ],
+          "mengto-agency-grid-layout-minimal": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:46:46.494Z",
+              "costUsd": 0,
+              "outputTokens": 6191,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-agency-grid-layout-minimal/run-1/",
+              "v": "13380d6e",
+              "hasShots": true
+            }
+          ],
+          "mengto-beautiful-shadows": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:47:46.683Z",
+              "costUsd": 0,
+              "outputTokens": 6701,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-beautiful-shadows/run-1/",
+              "v": "c0cefd33",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-scroll-storytelling": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:49:08.630Z",
+              "costUsd": 0,
+              "outputTokens": 6953,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-cinematic-scroll-storytelling/run-1/",
+              "v": "fa339954",
+              "hasShots": true
+            }
+          ],
+          "mengto-orange-clean-paper-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:49:22.249Z",
+              "costUsd": 0,
+              "outputTokens": 7560,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-orange-clean-paper-saas/run-1/",
+              "v": "cbb1ee50",
+              "hasShots": true
+            }
+          ],
+          "mengto-skeuomorphic-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:50:17.759Z",
+              "costUsd": 0,
+              "outputTokens": 7324,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-skeuomorphic-ui/run-1/",
+              "v": "21232f5e",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-gsap-lenis-motion-system": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:51:37.433Z",
+              "costUsd": 0,
+              "outputTokens": 7236,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-cinematic-gsap-lenis-motion-system/run-1/",
+              "v": "edc013df",
+              "hasShots": true
+            }
+          ],
+          "mengto-tailwindcss": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:52:01.199Z",
+              "costUsd": 0,
+              "outputTokens": 7726,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-tailwindcss/run-1/",
+              "v": "fb929c15",
+              "hasShots": true
+            }
+          ],
+          "addy-accessibility": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:52:33.920Z",
+              "costUsd": 0,
+              "outputTokens": 6594,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/addy-accessibility/run-1/",
+              "v": "b501d10c",
+              "hasShots": true
+            }
+          ],
+          "addy-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:53:30.377Z",
+              "costUsd": 0,
+              "outputTokens": 5372,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/addy-performance/run-1/",
+              "v": "6faf0519",
+              "hasShots": true
+            }
           ]
         },
         "skillarena-home": {
@@ -47798,6 +48438,166 @@
               "v": "4f1913e1",
               "hasShots": true
             }
+          ],
+          "mengto-editorial-tech": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:54:51.912Z",
+              "costUsd": 0,
+              "outputTokens": 8290,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-editorial-tech/run-1/",
+              "v": "44b29e99",
+              "hasShots": true
+            }
+          ],
+          "mengto-agency-grid-layout-minimal": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:54:45.527Z",
+              "costUsd": 0,
+              "outputTokens": 6345,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-agency-grid-layout-minimal/run-1/",
+              "v": "dc2cc74d",
+              "hasShots": true
+            }
+          ],
+          "mengto-beautiful-shadows": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:57:13.287Z",
+              "costUsd": 0,
+              "outputTokens": 10926,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-beautiful-shadows/run-1/",
+              "v": "5e6b9800",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-scroll-storytelling": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:58:41.298Z",
+              "costUsd": 0,
+              "outputTokens": 11575,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-cinematic-scroll-storytelling/run-1/",
+              "v": "571ff892",
+              "hasShots": true
+            }
+          ],
+          "mengto-orange-clean-paper-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T04:58:06.922Z",
+              "costUsd": 0,
+              "outputTokens": 9509,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-orange-clean-paper-saas/run-1/",
+              "v": "aa602910",
+              "hasShots": true
+            }
+          ],
+          "mengto-skeuomorphic-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T05:00:37.835Z",
+              "costUsd": 0,
+              "outputTokens": 9992,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-skeuomorphic-ui/run-1/",
+              "v": "37d1402a",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-gsap-lenis-motion-system": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T05:01:17.603Z",
+              "costUsd": 0,
+              "outputTokens": 9303,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-cinematic-gsap-lenis-motion-system/run-1/",
+              "v": "f688a14c",
+              "hasShots": true
+            }
+          ],
+          "mengto-tailwindcss": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T05:01:13.116Z",
+              "costUsd": 0,
+              "outputTokens": 7368,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-tailwindcss/run-1/",
+              "v": "e88e1c23",
+              "hasShots": true
+            }
+          ],
+          "addy-accessibility": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T05:03:21.883Z",
+              "costUsd": 0,
+              "outputTokens": 7934,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/addy-accessibility/run-1/",
+              "v": "298c6312",
+              "hasShots": true
+            }
+          ],
+          "addy-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T05:04:04.500Z",
+              "costUsd": 0,
+              "outputTokens": 8369,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/addy-performance/run-1/",
+              "v": "4e999cef",
+              "hasShots": true
+            }
           ]
         }
       },
@@ -48727,6 +49527,166 @@
               "fullPageTruncated": false,
               "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-product-proof-saas/run-1/",
               "v": "6dd5d8a6",
+              "hasShots": true
+            }
+          ],
+          "mengto-editorial-tech": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T05:06:59.858Z",
+              "costUsd": 0,
+              "outputTokens": 8522,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-editorial-tech/run-1/",
+              "v": "3143894a",
+              "hasShots": true
+            }
+          ],
+          "mengto-agency-grid-layout-minimal": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T05:06:57.679Z",
+              "costUsd": 0,
+              "outputTokens": 8384,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-agency-grid-layout-minimal/run-1/",
+              "v": "fa668793",
+              "hasShots": true
+            }
+          ],
+          "mengto-beautiful-shadows": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T05:06:58.913Z",
+              "costUsd": 0,
+              "outputTokens": 8399,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-beautiful-shadows/run-1/",
+              "v": "e6861116",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-scroll-storytelling": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T07:33:59.364Z",
+              "costUsd": 0,
+              "outputTokens": 9974,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-cinematic-scroll-storytelling/run-1/",
+              "v": "43446568",
+              "hasShots": true
+            }
+          ],
+          "mengto-orange-clean-paper-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T07:33:36.630Z",
+              "costUsd": 0,
+              "outputTokens": 8853,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-orange-clean-paper-saas/run-1/",
+              "v": "955e89d8",
+              "hasShots": true
+            }
+          ],
+          "mengto-skeuomorphic-ui": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T07:33:28.640Z",
+              "costUsd": 0,
+              "outputTokens": 8467,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-skeuomorphic-ui/run-1/",
+              "v": "da5c4d98",
+              "hasShots": true
+            }
+          ],
+          "mengto-cinematic-gsap-lenis-motion-system": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T07:36:28.345Z",
+              "costUsd": 0,
+              "outputTokens": 8734,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-cinematic-gsap-lenis-motion-system/run-1/",
+              "v": "e6c8bc56",
+              "hasShots": true
+            }
+          ],
+          "mengto-tailwindcss": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T07:36:28.360Z",
+              "costUsd": 0,
+              "outputTokens": 8335,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-tailwindcss/run-1/",
+              "v": "fce8d8cb",
+              "hasShots": true
+            }
+          ],
+          "addy-accessibility": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T07:43:30.150Z",
+              "costUsd": 0,
+              "outputTokens": 8225,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/addy-accessibility/run-1/",
+              "v": "7bad801e",
+              "hasShots": true
+            }
+          ],
+          "addy-performance": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T07:43:08.757Z",
+              "costUsd": 0,
+              "outputTokens": 7349,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/addy-performance/run-1/",
+              "v": "a19488d9",
               "hasShots": true
             }
           ]

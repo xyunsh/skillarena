@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "addy-accessibility",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-07T04:44:37.517Z",
+  "inputTokens": 24977,
+  "outputTokens": 6873,
+  "costUsd": 0,
+  "durationMs": 141667,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T05:08:02.875Z",
+    "fullPageHeight": 1364,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

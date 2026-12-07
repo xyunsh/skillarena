@@ -1,0 +1,28 @@
+{
+  "briefId": "signup-form",
+  "skillId": "mengto-orange-clean-paper-saas",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "5ea1661a0e05d82b054553daaa6baf6d0233c33c",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T04:49:22.249Z",
+  "inputTokens": 17185,
+  "outputTokens": 7560,
+  "costUsd": 0,
+  "durationMs": 155753,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T05:09:03.668Z",
+    "fullPageHeight": 902,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

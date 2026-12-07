@@ -1,0 +1,32 @@
+{
+  "briefId": "skillarena-live",
+  "skillId": "mengto-beautiful-shadows",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "5ea1661a0e05d82b054553daaa6baf6d0233c33c",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T05:06:58.913Z",
+  "inputTokens": 19241,
+  "outputTokens": 8399,
+  "costUsd": 0,
+  "durationMs": 173586,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "patches": [
+    "thumb-live-v2",
+    "logo-home-link-v1"
+  ],
+  "screenshots": {
+    "takenAt": "2026-12-07T07:44:09.797Z",
+    "fullPageHeight": 2354,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}
