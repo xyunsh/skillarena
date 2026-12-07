@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T00:54:26.177Z",
+  "builtAt": "2026-12-07T04:09:23.950Z",
   "lastGeneratedAt": "2026-12-01T17:30:56.102Z",
   "models": [
     "claude-opus-5-5"
@@ -43729,6 +43729,70 @@
               "v": "821d8144",
               "hasShots": true
             }
+          ],
+          "ibelick-fixing-metadata": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:30:19.735Z",
+              "costUsd": 0,
+              "outputTokens": 9288,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/ibelick-fixing-metadata/run-1/",
+              "v": "3e2043af",
+              "hasShots": true
+            }
+          ],
+          "mengto-build-awwwards-quality-sites": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:31:49.395Z",
+              "costUsd": 0,
+              "outputTokens": 13237,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-build-awwwards-quality-sites/run-1/",
+              "v": "53f4618c",
+              "hasShots": true
+            }
+          ],
+          "mengto-design-first-ui-prompting": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:33:43.685Z",
+              "costUsd": 0,
+              "outputTokens": 9922,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-design-first-ui-prompting/run-1/",
+              "v": "5b9fb688",
+              "hasShots": true
+            }
+          ],
+          "mengto-product-proof-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:35:38.140Z",
+              "costUsd": 0,
+              "outputTokens": 11193,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/mengto-product-proof-saas/run-1/",
+              "v": "c70862ca",
+              "hasShots": true
+            }
           ]
         },
         "mobile-app": {
@@ -44668,6 +44732,70 @@
               "fullPageTruncated": false,
               "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/ibelick-fixing-motion-performance/run-1/",
               "v": "931f5636",
+              "hasShots": true
+            }
+          ],
+          "ibelick-fixing-metadata": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:35:02.094Z",
+              "costUsd": 0,
+              "outputTokens": 8978,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/ibelick-fixing-metadata/run-1/",
+              "v": "54f6b395",
+              "hasShots": true
+            }
+          ],
+          "mengto-build-awwwards-quality-sites": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:36:11.625Z",
+              "costUsd": 0,
+              "outputTokens": 7174,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-build-awwwards-quality-sites/run-1/",
+              "v": "2ce3bc58",
+              "hasShots": true
+            }
+          ],
+          "mengto-design-first-ui-prompting": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:37:43.960Z",
+              "costUsd": 0,
+              "outputTokens": 7841,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-design-first-ui-prompting/run-1/",
+              "v": "b113e7b8",
+              "hasShots": true
+            }
+          ],
+          "mengto-product-proof-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:38:27.583Z",
+              "costUsd": 0,
+              "outputTokens": 8219,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/mengto-product-proof-saas/run-1/",
+              "v": "89d5543f",
               "hasShots": true
             }
           ]
@@ -45611,6 +45739,70 @@
               "v": "b30845c1",
               "hasShots": true
             }
+          ],
+          "ibelick-fixing-metadata": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:27:07.398Z",
+              "costUsd": 0,
+              "outputTokens": 9096,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/ibelick-fixing-metadata/run-1/",
+              "v": "64e35a0c",
+              "hasShots": true
+            }
+          ],
+          "mengto-build-awwwards-quality-sites": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:27:19.532Z",
+              "costUsd": 0,
+              "outputTokens": 9706,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-build-awwwards-quality-sites/run-1/",
+              "v": "7432953f",
+              "hasShots": true
+            }
+          ],
+          "mengto-design-first-ui-prompting": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:27:09.330Z",
+              "costUsd": 0,
+              "outputTokens": 9187,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-design-first-ui-prompting/run-1/",
+              "v": "0eee2a0c",
+              "hasShots": true
+            }
+          ],
+          "mengto-product-proof-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:31:57.712Z",
+              "costUsd": 0,
+              "outputTokens": 14275,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/mengto-product-proof-saas/run-1/",
+              "v": "553678ad",
+              "hasShots": true
+            }
           ]
         },
         "signup-form": {
@@ -46552,6 +46744,70 @@
               "v": "6226e468",
               "hasShots": true
             }
+          ],
+          "ibelick-fixing-metadata": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:38:57.340Z",
+              "costUsd": 0,
+              "outputTokens": 8052,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/ibelick-fixing-metadata/run-1/",
+              "v": "f5b61c1d",
+              "hasShots": true
+            }
+          ],
+          "mengto-build-awwwards-quality-sites": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:40:43.433Z",
+              "costUsd": 0,
+              "outputTokens": 8734,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-build-awwwards-quality-sites/run-1/",
+              "v": "b86d3e5f",
+              "hasShots": true
+            }
+          ],
+          "mengto-design-first-ui-prompting": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:40:43.426Z",
+              "costUsd": 0,
+              "outputTokens": 6571,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-design-first-ui-prompting/run-1/",
+              "v": "c5135209",
+              "hasShots": true
+            }
+          ],
+          "mengto-product-proof-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:41:23.210Z",
+              "costUsd": 0,
+              "outputTokens": 7080,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/mengto-product-proof-saas/run-1/",
+              "v": "b4313d78",
+              "hasShots": true
+            }
           ]
         },
         "skillarena-home": {
@@ -47478,6 +47734,70 @@
               "v": "80025492",
               "hasShots": true
             }
+          ],
+          "ibelick-fixing-metadata": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:43:29.322Z",
+              "costUsd": 0,
+              "outputTokens": 7949,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/ibelick-fixing-metadata/run-1/",
+              "v": "d6cd8d50",
+              "hasShots": true
+            }
+          ],
+          "mengto-build-awwwards-quality-sites": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:44:19.602Z",
+              "costUsd": 0,
+              "outputTokens": 10575,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-build-awwwards-quality-sites/run-1/",
+              "v": "2321855d",
+              "hasShots": true
+            }
+          ],
+          "mengto-design-first-ui-prompting": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:44:21.181Z",
+              "costUsd": 0,
+              "outputTokens": 8667,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-design-first-ui-prompting/run-1/",
+              "v": "71221b12",
+              "hasShots": true
+            }
+          ],
+          "mengto-product-proof-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:46:30.247Z",
+              "costUsd": 0,
+              "outputTokens": 8793,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/mengto-product-proof-saas/run-1/",
+              "v": "4f1913e1",
+              "hasShots": true
+            }
           ]
         }
       },
@@ -48343,6 +48663,70 @@
               "fullPageTruncated": false,
               "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/ibelick-fixing-motion-performance/run-1/",
               "v": "895660f5",
+              "hasShots": true
+            }
+          ],
+          "ibelick-fixing-metadata": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:49:29.328Z",
+              "costUsd": 0,
+              "outputTokens": 8671,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/ibelick-fixing-metadata/run-1/",
+              "v": "9b1bd415",
+              "hasShots": true
+            }
+          ],
+          "mengto-build-awwwards-quality-sites": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:50:01.694Z",
+              "costUsd": 0,
+              "outputTokens": 10271,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-build-awwwards-quality-sites/run-1/",
+              "v": "c07305db",
+              "hasShots": true
+            }
+          ],
+          "mengto-design-first-ui-prompting": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:48:52.284Z",
+              "costUsd": 0,
+              "outputTokens": 6788,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-design-first-ui-prompting/run-1/",
+              "v": "72cd8eee",
+              "hasShots": true
+            }
+          ],
+          "mengto-product-proof-saas": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-07T02:52:20.772Z",
+              "costUsd": 0,
+              "outputTokens": 10188,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/mengto-product-proof-saas/run-1/",
+              "v": "6dd5d8a6",
               "hasShots": true
             }
           ]

@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "mengto-product-proof-saas",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "5ea1661a0e05d82b054553daaa6baf6d0233c33c",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T02:38:27.583Z",
+  "inputTokens": 18216,
+  "outputTokens": 8219,
+  "costUsd": 0,
+  "durationMs": 169441,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T02:52:57.602Z",
+    "fullPageHeight": 1317,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

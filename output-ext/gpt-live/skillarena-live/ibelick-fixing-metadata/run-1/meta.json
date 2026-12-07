@@ -1,0 +1,32 @@
+{
+  "briefId": "skillarena-live",
+  "skillId": "ibelick-fixing-metadata",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "00db7d656719c399c091f3ea138c6f42a7fa4d98",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T02:49:29.328Z",
+  "inputTokens": 19308,
+  "outputTokens": 8671,
+  "costUsd": 0,
+  "durationMs": 178086,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "patches": [
+    "thumb-live-v2",
+    "logo-home-link-v1"
+  ],
+  "screenshots": {
+    "takenAt": "2026-12-07T02:53:36.827Z",
+    "fullPageHeight": 2368,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}
