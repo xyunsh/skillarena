@@ -1,0 +1,28 @@
+{
+  "briefId": "saas-landing",
+  "skillId": "antfu-design",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "2df66b0830c6e51f0087caeee6ee3de401172199",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-07T16:27:39.573Z",
+  "inputTokens": 27759,
+  "outputTokens": 9409,
+  "costUsd": 0,
+  "durationMs": 193875,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T16:57:59.733Z",
+    "fullPageHeight": 2843,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

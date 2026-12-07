@@ -1,0 +1,28 @@
+{
+  "briefId": "signup-form",
+  "skillId": "prefer-container-queries",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "cf1c0094e1826230623ecdb6e7b3c44bdfc593c3",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T16:42:24.739Z",
+  "inputTokens": 18421,
+  "outputTokens": 6634,
+  "costUsd": 0,
+  "durationMs": 139003,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T16:58:22.422Z",
+    "fullPageHeight": 1002,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

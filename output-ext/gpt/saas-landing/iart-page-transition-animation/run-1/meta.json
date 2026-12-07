@@ -1,0 +1,28 @@
+{
+  "briefId": "saas-landing",
+  "skillId": "iart-page-transition-animation",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "b6dba3eb759726845a44163ff0bad70dd9e7fbb6",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-07T16:30:25.102Z",
+  "inputTokens": 21511,
+  "outputTokens": 8769,
+  "costUsd": 0,
+  "durationMs": 180636,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T16:58:07.607Z",
+    "fullPageHeight": 3209,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

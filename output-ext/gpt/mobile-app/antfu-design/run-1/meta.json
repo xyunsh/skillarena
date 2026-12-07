@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "antfu-design",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "2df66b0830c6e51f0087caeee6ee3de401172199",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-07T16:38:47.256Z",
+  "inputTokens": 27757,
+  "outputTokens": 10419,
+  "costUsd": 0,
+  "durationMs": 215433,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T16:57:48.218Z",
+    "fullPageHeight": 1279,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

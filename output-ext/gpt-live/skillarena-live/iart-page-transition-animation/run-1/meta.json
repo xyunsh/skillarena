@@ -1,0 +1,32 @@
+{
+  "briefId": "skillarena-live",
+  "skillId": "iart-page-transition-animation",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "b6dba3eb759726845a44163ff0bad70dd9e7fbb6",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-07T16:56:28.617Z",
+  "inputTokens": 22528,
+  "outputTokens": 7754,
+  "costUsd": 0,
+  "durationMs": 161108,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "patches": [
+    "thumb-live-v2",
+    "logo-home-link-v1"
+  ],
+  "screenshots": {
+    "takenAt": "2026-12-07T16:58:59.090Z",
+    "fullPageHeight": 2067,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

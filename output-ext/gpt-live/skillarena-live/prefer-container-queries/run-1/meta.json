@@ -1,0 +1,32 @@
+{
+  "briefId": "skillarena-live",
+  "skillId": "prefer-container-queries",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "cf1c0094e1826230623ecdb6e7b3c44bdfc593c3",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T16:53:47.505Z",
+  "inputTokens": 19445,
+  "outputTokens": 7142,
+  "costUsd": 0,
+  "durationMs": 148578,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "patches": [
+    "thumb-live-v2",
+    "logo-home-link-v1"
+  ],
+  "screenshots": {
+    "takenAt": "2026-12-07T16:59:01.240Z",
+    "fullPageHeight": 38542,
+    "fullPageTruncated": true,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

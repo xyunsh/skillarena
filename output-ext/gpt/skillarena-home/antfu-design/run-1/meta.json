@@ -1,0 +1,28 @@
+{
+  "briefId": "skillarena-home",
+  "skillId": "antfu-design",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "2df66b0830c6e51f0087caeee6ee3de401172199",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-07T16:48:36.785Z",
+  "inputTokens": 27784,
+  "outputTokens": 10850,
+  "costUsd": 0,
+  "durationMs": 222587,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T16:58:25.050Z",
+    "fullPageHeight": 1945,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

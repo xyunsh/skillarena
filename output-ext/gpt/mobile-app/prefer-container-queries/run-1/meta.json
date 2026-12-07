@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "prefer-container-queries",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "cf1c0094e1826230623ecdb6e7b3c44bdfc593c3",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T16:37:09.706Z",
+  "inputTokens": 18426,
+  "outputTokens": 6563,
+  "costUsd": 0,
+  "durationMs": 136965,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T16:57:57.802Z",
+    "fullPageHeight": 1068,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

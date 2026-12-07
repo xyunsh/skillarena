@@ -1,0 +1,28 @@
+{
+  "briefId": "saas-landing",
+  "skillId": "prefer-container-queries",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "cf1c0094e1826230623ecdb6e7b3c44bdfc593c3",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-07T16:27:49.224Z",
+  "inputTokens": 18428,
+  "outputTokens": 9783,
+  "costUsd": 0,
+  "durationMs": 203528,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-07T16:58:11.117Z",
+    "fullPageHeight": 3016,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}
