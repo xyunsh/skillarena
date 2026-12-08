@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "kemiljk-interaction-contracts",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "87129c9747468e380adc28a98226fdffcd55ce9b",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-08T15:33:32.937Z",
+  "inputTokens": 18077,
+  "outputTokens": 9218,
+  "costUsd": 0,
+  "durationMs": 190990,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-08T15:50:34.926Z",
+    "fullPageHeight": 1379,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

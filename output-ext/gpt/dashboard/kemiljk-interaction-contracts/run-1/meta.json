@@ -1,0 +1,28 @@
+{
+  "briefId": "dashboard",
+  "skillId": "kemiljk-interaction-contracts",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "87129c9747468e380adc28a98226fdffcd55ce9b",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-08T15:29:08.037Z",
+  "inputTokens": 18068,
+  "outputTokens": 11021,
+  "costUsd": 0,
+  "durationMs": 226507,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-08T15:50:27.391Z",
+    "fullPageHeight": 1319,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

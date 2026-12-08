@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "kemiljk-interface-affordances",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "87129c9747468e380adc28a98226fdffcd55ce9b",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-08T15:31:37.802Z",
+  "inputTokens": 17623,
+  "outputTokens": 7181,
+  "costUsd": 0,
+  "durationMs": 149762,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-08T15:50:39.975Z",
+    "fullPageHeight": 1083,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

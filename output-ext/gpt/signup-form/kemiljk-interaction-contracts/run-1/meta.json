@@ -1,0 +1,28 @@
+{
+  "briefId": "signup-form",
+  "skillId": "kemiljk-interaction-contracts",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "87129c9747468e380adc28a98226fdffcd55ce9b",
+  "referencesInlined": false,
+  "generatedAt": "2026-12-08T15:36:45.770Z",
+  "inputTokens": 18072,
+  "outputTokens": 7284,
+  "costUsd": 0,
+  "durationMs": 151045,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-08T15:50:59.250Z",
+    "fullPageHeight": 1124,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

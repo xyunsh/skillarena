@@ -1,0 +1,28 @@
+{
+  "briefId": "mobile-app",
+  "skillId": "balise-ux-writing",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "f596a61fa8f4471054b1ed75d17bc6699db4572d",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-08T15:34:00.993Z",
+  "inputTokens": 24499,
+  "outputTokens": 6869,
+  "costUsd": 0,
+  "durationMs": 143188,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-08T15:50:33.663Z",
+    "fullPageHeight": 1108,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

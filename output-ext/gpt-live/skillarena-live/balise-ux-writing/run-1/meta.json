@@ -1,0 +1,32 @@
+{
+  "briefId": "skillarena-live",
+  "skillId": "balise-ux-writing",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "f596a61fa8f4471054b1ed75d17bc6699db4572d",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-08T15:47:25.060Z",
+  "inputTokens": 25516,
+  "outputTokens": 7828,
+  "costUsd": 0,
+  "durationMs": 162448,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "patches": [
+    "thumb-live-v2",
+    "logo-home-link-v1"
+  ],
+  "screenshots": {
+    "takenAt": "2026-12-08T15:51:25.147Z",
+    "fullPageHeight": 2245,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

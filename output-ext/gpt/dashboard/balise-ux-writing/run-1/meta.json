@@ -1,0 +1,28 @@
+{
+  "briefId": "dashboard",
+  "skillId": "balise-ux-writing",
+  "run": 1,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "skillCommit": "f596a61fa8f4471054b1ed75d17bc6699db4572d",
+  "referencesInlined": true,
+  "generatedAt": "2026-12-08T15:28:30.713Z",
+  "inputTokens": 24490,
+  "outputTokens": 9132,
+  "costUsd": 0,
+  "durationMs": 187708,
+  "status": "ok",
+  "error": null,
+  "stopReason": null,
+  "backend": "codex-exec",
+  "costIsEstimate": true,
+  "screenshots": {
+    "takenAt": "2026-12-08T15:50:22.149Z",
+    "fullPageHeight": 1319,
+    "fullPageTruncated": false,
+    "networkIdleTimedOut": false,
+    "scrolledForReveal": true,
+    "hiddenAfterScroll": 0,
+    "blockedRequests": []
+  }
+}

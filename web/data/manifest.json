@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T17:12:06.063Z",
+  "builtAt": "2026-12-08T16:04:37.938Z",
   "lastGeneratedAt": "2026-12-01T17:30:56.102Z",
   "models": [
     "claude-opus-5-5"
@@ -44033,6 +44033,166 @@
               "v": "bcc22e1f",
               "hasShots": true
             }
+          ],
+          "iart-accessible-animation": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:52:32.626Z",
+              "costUsd": 0,
+              "outputTokens": 9646,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/iart-accessible-animation/run-1/",
+              "v": "8f057625",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-design-engineering": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:55:42.736Z",
+              "costUsd": 0,
+              "outputTokens": 9820,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/kemiljk-design-engineering/run-1/",
+              "v": "ce3f0549",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-modern-css-html": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:56:08.429Z",
+              "costUsd": 0,
+              "outputTokens": 10354,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/kemiljk-modern-css-html/run-1/",
+              "v": "57d6f6e4",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-fluid-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:56:30.009Z",
+              "costUsd": 0,
+              "outputTokens": 11155,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/kemiljk-fluid-design/run-1/",
+              "v": "17b20ad9",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-real-content-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:59:06.486Z",
+              "costUsd": 0,
+              "outputTokens": 9916,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/kemiljk-real-content-design/run-1/",
+              "v": "9521bf25",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interface-affordances": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:26:16.009Z",
+              "costUsd": 0,
+              "outputTokens": 9665,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/kemiljk-interface-affordances/run-1/",
+              "v": "e3f0b52a",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interaction-contracts": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:29:08.037Z",
+              "costUsd": 0,
+              "outputTokens": 11021,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/kemiljk-interaction-contracts/run-1/",
+              "v": "5110aeb9",
+              "hasShots": true
+            }
+          ],
+          "balise-ux-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:28:30.713Z",
+              "costUsd": 0,
+              "outputTokens": 9132,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/balise-ux-writing/run-1/",
+              "v": "68d6f1d3",
+              "hasShots": true
+            }
+          ],
+          "emil-choreograph": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:30:21.945Z",
+              "costUsd": 0,
+              "outputTokens": 12012,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/emil-choreograph/run-1/",
+              "v": "63c2deb7",
+              "hasShots": true
+            }
+          ],
+          "addy-core-web-vitals": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:31:40.861Z",
+              "costUsd": 0,
+              "outputTokens": 9233,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/dashboard/addy-core-web-vitals/run-1/",
+              "v": "7563ebb6",
+              "hasShots": true
+            }
           ]
         },
         "mobile-app": {
@@ -45276,6 +45436,166 @@
               "fullPageTruncated": false,
               "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/iart-glassmorphism/run-1/",
               "v": "60e89d5d",
+              "hasShots": true
+            }
+          ],
+          "iart-accessible-animation": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:58:44.449Z",
+              "costUsd": 0,
+              "outputTokens": 7457,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/iart-accessible-animation/run-1/",
+              "v": "cc4b864d",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-design-engineering": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:59:12.288Z",
+              "costUsd": 0,
+              "outputTokens": 7838,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/kemiljk-design-engineering/run-1/",
+              "v": "d83d96b4",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-modern-css-html": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:01:49.685Z",
+              "costUsd": 0,
+              "outputTokens": 8970,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/kemiljk-modern-css-html/run-1/",
+              "v": "0d09ab4e",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-fluid-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:02:05.811Z",
+              "costUsd": 0,
+              "outputTokens": 8620,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/kemiljk-fluid-design/run-1/",
+              "v": "b563b765",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-real-content-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:02:15.185Z",
+              "costUsd": 0,
+              "outputTokens": 8825,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/kemiljk-real-content-design/run-1/",
+              "v": "c8d221c0",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interface-affordances": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:31:37.802Z",
+              "costUsd": 0,
+              "outputTokens": 7181,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/kemiljk-interface-affordances/run-1/",
+              "v": "97c63814",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interaction-contracts": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:33:32.937Z",
+              "costUsd": 0,
+              "outputTokens": 9218,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/kemiljk-interaction-contracts/run-1/",
+              "v": "01ce1c97",
+              "hasShots": true
+            }
+          ],
+          "balise-ux-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:34:00.993Z",
+              "costUsd": 0,
+              "outputTokens": 6869,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/balise-ux-writing/run-1/",
+              "v": "40c69292",
+              "hasShots": true
+            }
+          ],
+          "emil-choreograph": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:34:14.723Z",
+              "costUsd": 0,
+              "outputTokens": 7423,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/emil-choreograph/run-1/",
+              "v": "d3e0c883",
+              "hasShots": true
+            }
+          ],
+          "addy-core-web-vitals": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:36:15.977Z",
+              "costUsd": 0,
+              "outputTokens": 7886,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/mobile-app/addy-core-web-vitals/run-1/",
+              "v": "5cbcac24",
               "hasShots": true
             }
           ]
@@ -46523,6 +46843,166 @@
               "v": "4298e5f8",
               "hasShots": true
             }
+          ],
+          "iart-accessible-animation": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:48:33.537Z",
+              "costUsd": 0,
+              "outputTokens": 9480,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/iart-accessible-animation/run-1/",
+              "v": "6f33edb7",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-design-engineering": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:49:13.767Z",
+              "costUsd": 0,
+              "outputTokens": 11550,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/kemiljk-design-engineering/run-1/",
+              "v": "fd1d1608",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-modern-css-html": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:48:48.008Z",
+              "costUsd": 0,
+              "outputTokens": 10436,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/kemiljk-modern-css-html/run-1/",
+              "v": "53295e0e",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-fluid-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:52:37.193Z",
+              "costUsd": 0,
+              "outputTokens": 11799,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/kemiljk-fluid-design/run-1/",
+              "v": "5780fa7a",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-real-content-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T14:52:21.086Z",
+              "costUsd": 0,
+              "outputTokens": 10368,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/kemiljk-real-content-design/run-1/",
+              "v": "62984c72",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interface-affordances": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:22:14.492Z",
+              "costUsd": 0,
+              "outputTokens": 7947,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/kemiljk-interface-affordances/run-1/",
+              "v": "5ae692eb",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interaction-contracts": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:22:56.559Z",
+              "costUsd": 0,
+              "outputTokens": 10067,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/kemiljk-interaction-contracts/run-1/",
+              "v": "bf3ec42c",
+              "hasShots": true
+            }
+          ],
+          "balise-ux-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:22:39.504Z",
+              "costUsd": 0,
+              "outputTokens": 9191,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/balise-ux-writing/run-1/",
+              "v": "560a93eb",
+              "hasShots": true
+            }
+          ],
+          "emil-choreograph": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:25:21.526Z",
+              "costUsd": 0,
+              "outputTokens": 9073,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/emil-choreograph/run-1/",
+              "v": "dfd371e3",
+              "hasShots": true
+            }
+          ],
+          "addy-core-web-vitals": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:25:23.004Z",
+              "costUsd": 0,
+              "outputTokens": 7912,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/saas-landing/addy-core-web-vitals/run-1/",
+              "v": "38b7cfe9",
+              "hasShots": true
+            }
           ]
         },
         "signup-form": {
@@ -47768,6 +48248,166 @@
               "v": "b532ddd1",
               "hasShots": true
             }
+          ],
+          "iart-accessible-animation": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:04:08.490Z",
+              "costUsd": 0,
+              "outputTokens": 6641,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/iart-accessible-animation/run-1/",
+              "v": "9e6fba15",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-design-engineering": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:04:02.516Z",
+              "costUsd": 0,
+              "outputTokens": 5567,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/kemiljk-design-engineering/run-1/",
+              "v": "62875b74",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-modern-css-html": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:05:02.750Z",
+              "costUsd": 0,
+              "outputTokens": 8108,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/kemiljk-modern-css-html/run-1/",
+              "v": "1cb62712",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-fluid-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:06:31.604Z",
+              "costUsd": 0,
+              "outputTokens": 7150,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/kemiljk-fluid-design/run-1/",
+              "v": "05a00aa4",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-real-content-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:06:41.646Z",
+              "costUsd": 0,
+              "outputTokens": 7421,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/kemiljk-real-content-design/run-1/",
+              "v": "17aa2e55",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interface-affordances": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:35:59.099Z",
+              "costUsd": 0,
+              "outputTokens": 5625,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/kemiljk-interface-affordances/run-1/",
+              "v": "65afbeaa",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interaction-contracts": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:36:45.770Z",
+              "costUsd": 0,
+              "outputTokens": 7284,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/kemiljk-interaction-contracts/run-1/",
+              "v": "8af9ab84",
+              "hasShots": true
+            }
+          ],
+          "balise-ux-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:38:34.845Z",
+              "costUsd": 0,
+              "outputTokens": 7458,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/balise-ux-writing/run-1/",
+              "v": "60ea908f",
+              "hasShots": true
+            }
+          ],
+          "emil-choreograph": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:38:35.864Z",
+              "costUsd": 0,
+              "outputTokens": 6710,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/emil-choreograph/run-1/",
+              "v": "72e4d6a2",
+              "hasShots": true
+            }
+          ],
+          "addy-core-web-vitals": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:38:56.806Z",
+              "costUsd": 0,
+              "outputTokens": 6272,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/signup-form/addy-core-web-vitals/run-1/",
+              "v": "7a388049",
+              "hasShots": true
+            }
           ]
         },
         "skillarena-home": {
@@ -48998,6 +49638,166 @@
               "v": "baa083b3",
               "hasShots": true
             }
+          ],
+          "iart-accessible-animation": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:07:43.263Z",
+              "costUsd": 0,
+              "outputTokens": 7749,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/iart-accessible-animation/run-1/",
+              "v": "0d756295",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-design-engineering": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:10:10.739Z",
+              "costUsd": 0,
+              "outputTokens": 10656,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/kemiljk-design-engineering/run-1/",
+              "v": "1c4cd5e7",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-modern-css-html": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:09:49.596Z",
+              "costUsd": 0,
+              "outputTokens": 9125,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/kemiljk-modern-css-html/run-1/",
+              "v": "a6faf883",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-fluid-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:10:34.351Z",
+              "costUsd": 0,
+              "outputTokens": 8257,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/kemiljk-fluid-design/run-1/",
+              "v": "2b357630",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-real-content-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:12:46.144Z",
+              "costUsd": 0,
+              "outputTokens": 8483,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/kemiljk-real-content-design/run-1/",
+              "v": "e101feb6",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interface-affordances": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:41:30.974Z",
+              "costUsd": 0,
+              "outputTokens": 8496,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/kemiljk-interface-affordances/run-1/",
+              "v": "54354a5d",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interaction-contracts": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:42:03.336Z",
+              "costUsd": 0,
+              "outputTokens": 10061,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/kemiljk-interaction-contracts/run-1/",
+              "v": "48daa2d5",
+              "hasShots": true
+            }
+          ],
+          "balise-ux-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:41:28.622Z",
+              "costUsd": 0,
+              "outputTokens": 7259,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/balise-ux-writing/run-1/",
+              "v": "54ced0fc",
+              "hasShots": true
+            }
+          ],
+          "emil-choreograph": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:44:26.545Z",
+              "costUsd": 0,
+              "outputTokens": 8634,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/emil-choreograph/run-1/",
+              "v": "78aaac5a",
+              "hasShots": true
+            }
+          ],
+          "addy-core-web-vitals": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:44:41.549Z",
+              "costUsd": 0,
+              "outputTokens": 9128,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt/skillarena-home/addy-core-web-vitals/run-1/",
+              "v": "cdf0a3d6",
+              "hasShots": true
+            }
           ]
         }
       },
@@ -50167,6 +50967,166 @@
               "fullPageTruncated": false,
               "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/iart-glassmorphism/run-1/",
               "v": "ba617517",
+              "hasShots": true
+            }
+          ],
+          "iart-accessible-animation": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:16:06.401Z",
+              "costUsd": 0,
+              "outputTokens": 9694,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/iart-accessible-animation/run-1/",
+              "v": "5037daf1",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-design-engineering": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:16:02.025Z",
+              "costUsd": 0,
+              "outputTokens": 9433,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/kemiljk-design-engineering/run-1/",
+              "v": "a1587235",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-modern-css-html": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:15:49.127Z",
+              "costUsd": 0,
+              "outputTokens": 8839,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/kemiljk-modern-css-html/run-1/",
+              "v": "2fb19eb2",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-fluid-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:18:26.008Z",
+              "costUsd": 0,
+              "outputTokens": 7586,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/kemiljk-fluid-design/run-1/",
+              "v": "2424ee53",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-real-content-design": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:19:09.149Z",
+              "costUsd": 0,
+              "outputTokens": 9041,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/kemiljk-real-content-design/run-1/",
+              "v": "57077de9",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interface-affordances": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:47:16.138Z",
+              "costUsd": 0,
+              "outputTokens": 7365,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/kemiljk-interface-affordances/run-1/",
+              "v": "263ebeab",
+              "hasShots": true
+            }
+          ],
+          "kemiljk-interaction-contracts": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:47:27.681Z",
+              "costUsd": 0,
+              "outputTokens": 7939,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/kemiljk-interaction-contracts/run-1/",
+              "v": "3ed4297f",
+              "hasShots": true
+            }
+          ],
+          "balise-ux-writing": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:47:25.060Z",
+              "costUsd": 0,
+              "outputTokens": 7828,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/balise-ux-writing/run-1/",
+              "v": "ba2664df",
+              "hasShots": true
+            }
+          ],
+          "emil-choreograph": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:50:01.192Z",
+              "costUsd": 0,
+              "outputTokens": 7962,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/emil-choreograph/run-1/",
+              "v": "491eead7",
+              "hasShots": true
+            }
+          ],
+          "addy-core-web-vitals": [
+            {
+              "run": 1,
+              "status": "ok",
+              "error": null,
+              "model": "gpt-6.1-sol",
+              "generatedAt": "2026-12-08T15:50:03.176Z",
+              "costUsd": 0,
+              "outputTokens": 7666,
+              "css": null,
+              "fullPageTruncated": false,
+              "base": "https://assets.skillarena.dev/ext/gpt-live/skillarena-live/addy-core-web-vitals/run-1/",
+              "v": "6bb4c7c1",
               "hasShots": true
             }
           ]
