@@ -110,7 +110,8 @@ export const compareTrayScript = `(function () {
  * Every element with data-live-skill / data-live-brief / data-live-run and a source (data-live-src, which opens
  * the dialog on click, or data-live-href, a plain link) registers a page. The tabs switch the brief for the same
  * skill and run; previous / next move through the other pages of the current brief (skills on the matrix, runs
- * on a skill page). Mobile-first briefs open at phone width.
+ * on a skill page). Mobile-first briefs open at phone width. The model switch (All / Claude / GPT) limits
+ * previous / next to one model's pages; it is kept in localStorage and shown only when pages of both are listed.
  */
 export const liveDialogScript = `(function () {
   var dlg = document.getElementById('live-dialog');
@@ -118,6 +119,22 @@ export const liveDialogScript = `(function () {
   var prev = document.getElementById('live-prev'), next = document.getElementById('live-next');
   var tabs = [].slice.call(dlg.querySelectorAll('[data-live-brief-tab]'));
   var pages = [], cur = null;
+  // Model filter: "all", "claude" (pages without data-live-ext) or an ext id such as "gpt".
+  var models = document.getElementById('live-models');
+  var modelBtns = [].slice.call(models.querySelectorAll('[data-live-model]'));
+  var model = 'all';
+  try { model = localStorage.getItem('sa-live-model') || 'all'; } catch (e) {}
+  function modelOf(p) { return p.ext || 'claude'; }
+  function inModel(p) { return model === 'all' || modelOf(p) === model; }
+  function syncModels() {
+    var have = pages.map(modelOf);
+    models.hidden = have.every(function (m) { return m === have[0]; });
+    modelBtns.forEach(function (b) {
+      var m = b.getAttribute('data-live-model');
+      b.setAttribute('aria-pressed', String(m === model));
+      b.hidden = m !== 'all' && have.indexOf(m) < 0;
+    });
+  }
   function src(el) { return el.getAttribute('data-live-src') || el.getAttribute('data-live-href'); }
   function collect() {
     pages = [].slice.call(document.querySelectorAll('[data-live-skill]')).filter(function (el) { return !dlg.contains(el) && src(el) && !el.closest('[hidden]'); }).map(function (el) {
@@ -138,7 +155,7 @@ export const liveDialogScript = `(function () {
   }
   // Pages of the current brief: one per skill (same run) when the page shows several skills, else every run.
   function inBrief() {
-    var all = pages.filter(function (p) { return p.brief === cur.brief; });
+    var all = pages.filter(function (p) { return p.brief === cur.brief && inModel(p); });
     var skills = all.map(function (p) { return p.skill; }).filter(function (x, i, a) { return a.indexOf(x) === i; });
     var list = skills.length > 1 ? skills.map(function (k) { return find(k, cur.brief, cur.run); }) : all;
     return list.filter(function (p, i, a) { return p && a.findIndex(function (q) { return q && q.skill === p.skill && q.run === p.run; }) === i; });
@@ -168,6 +185,7 @@ export const liveDialogScript = `(function () {
     prev.disabled = i <= 0;
     next.disabled = i >= list.length - 1;
     prev.hidden = next.hidden = list.length < 2;
+    syncModels();
     syncCmp();
   }
   // "Add to compare": the current skill into the compare list (compareTrayScript).
@@ -193,9 +211,24 @@ export const liveDialogScript = `(function () {
     if (btn && !dlg.contains(btn)) {
       e.preventDefault();
       collect();
-      show(pages.filter(function (p) { return p.el === btn; })[0]);
+      var opened = pages.filter(function (p) { return p.el === btn; })[0];
+      // A page outside the chosen model opens with all models, so ‹ › still find it.
+      if (opened && !inModel(opened)) model = 'all';
+      show(opened);
       dlg.showModal();
       if (window.saTrack) saTrack('live_open', document.getElementById('live-title').textContent);
+      return;
+    }
+    var mb = e.target.closest && e.target.closest('[data-live-model]');
+    if (mb && cur) {
+      model = mb.getAttribute('data-live-model');
+      try { localStorage.setItem('sa-live-model', model); } catch (err) {}
+      // Stay on the same skill in the chosen model when it has a page for this brief, else its first page.
+      if (!inModel(cur)) {
+        var key = model === 'claude' || model === 'all' ? cur.id : cur.id + '~' + model;
+        var same = find(key, cur.brief, cur.run);
+        show(same || inBrief()[0] || cur);
+      } else show(cur);
       return;
     }
     var tab = e.target.closest && e.target.closest('[data-live-brief-tab]');

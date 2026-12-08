@@ -71,6 +71,18 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                                 ›
                             </button>
                         </div>
+                        {/* Which model's pages ‹ › browse; shown only when the open page lists more than one model. */}
+                        <div className="seg live-models" id="live-models" role="group" aria-label="Model" hidden>
+                            <button type="button" data-live-model="all" aria-pressed="true">
+                                All
+                            </button>
+                            <button type="button" data-live-model="claude" aria-pressed="false">
+                                Claude
+                            </button>
+                            <button type="button" data-live-model="gpt" aria-pressed="false">
+                                GPT
+                            </button>
+                        </div>
                         <span className="live-title" id="live-title"></span>
                         <div className="seg live-briefs" role="group" aria-label="Brief">
                             {briefs.map((b) => (

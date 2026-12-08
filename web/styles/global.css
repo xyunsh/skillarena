@@ -220,7 +220,6 @@ details.brief-text p { white-space: pre-wrap; background: var(--surface); border
 @media (max-width: 640px) {
   .skill-search { flex: 1 1 100%; margin-left: 0; }
   .skill-search input { width: 100%; }
-  #live-dialog { --live-bar-h: 84px; }
   .live-bar { flex-wrap: wrap; gap: 8px; }
   .live-bar .live-title { order: 9; flex-basis: 100%; }
   .live-bar #live-close { margin-left: auto; }
@@ -230,7 +229,10 @@ details.brief-text p { white-space: pre-wrap; background: var(--surface); border
 .live-nav .btn:disabled { opacity: .35; cursor: default; }
 .live-count { min-width: 52px; text-align: center; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .live-title { flex: 1; font-size: 13px; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.live-frame-wrap { height: calc(100% - var(--live-bar-h, 52px)); display: flex; justify-content: center; background: #e9e9e5; }
+/* The bar wraps to more rows on narrow screens; the frame takes whatever height is left. */
+#live-dialog[open] { display: flex; flex-direction: column; }
+.live-bar { flex: none; }
+.live-frame-wrap { flex: 1; min-height: 0; display: flex; justify-content: center; background: #e9e9e5; }
 #live-frame { width: 100%; height: 100%; border: 0; background: #fff; }
 #live-dialog[data-width='mobile'] #live-frame { width: 390px; max-width: 100%; }
 
@@ -309,6 +311,8 @@ details.brief-text p { white-space: pre-wrap; background: var(--surface); border
 .live-briefs { flex: none; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
 .live-briefs button { white-space: nowrap; }
 .live-briefs button:disabled { opacity: .4; cursor: default; }
+.live-models { flex: none; }
+.live-models[hidden] { display: none; }
 .live-bar .live-title { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 @media (max-width: 900px) { .live-briefs { order: 10; flex-basis: 100%; } }
 
